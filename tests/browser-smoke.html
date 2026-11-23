@@ -11,6 +11,8 @@ check('viewport width',w.innerWidth===width,String(w.innerWidth));
 for(const language of ['sk','en']){
 d.querySelector('[data-lang="'+language+'"]').click();
 check('language switch '+language,d.documentElement.lang===language);
+check('all four navigation links visible '+language,[...d.querySelectorAll('#main-nav>a')].length===4&&[...d.querySelectorAll('#main-nav>a')].every(link=>link.getClientRects().length>0));
+check('comfortable compact controls '+language,[...d.querySelectorAll('[data-lang],.project-open,.note-permalink')].every(control=>{const box=control.getBoundingClientRect();return box.width>=44&&box.height>=44;}));
 check('shareable language URL '+language,new URL(w.location.href).searchParams.get('lang')===language);
 check('matching profile '+language,d.querySelector('#download-profile').href.endsWith('jan-janda-profile-'+language+'.pdf'));
 check('matching metadata '+language,d.title===d.querySelector('meta[property="og:title"]').content);
