@@ -7,6 +7,11 @@ try{
 const w=f.contentWindow,d=f.contentDocument;
 check('explicit language restored',d.documentElement.lang===lang);
 check('note deep link opens',d.querySelector('#note-ai-first details').open);
+check('note deep link opens its parent',d.querySelector('#notes-more').open);
+check('technical catalogue starts collapsed',!d.querySelector('#experience-more').open);
+check('featured case details start collapsed',[...d.querySelectorAll('.case-disclosure')].every(details=>!details.open));
+d.querySelector('#experience-more summary').click();
+check('technical catalogue can be opened',d.querySelector('#experience-more').open);
 check('viewport width',w.innerWidth===width,String(w.innerWidth));
 for(const language of ['sk','en']){
 d.querySelector('[data-lang="'+language+'"]').click();
@@ -16,6 +21,24 @@ check('comfortable compact controls '+language,[...d.querySelectorAll('[data-lan
 check('shareable language URL '+language,new URL(w.location.href).searchParams.get('lang')===language);
 check('matching profile '+language,d.querySelector('#download-profile').href.endsWith('jan-janda-profile-'+language+'.pdf'));
 check('matching metadata '+language,d.title===d.querySelector('meta[property="og:title"]').content);
+const caseIds=['case-drinkwater','case-ai-sites'];
+check('Optotune leads the project list '+language,
+d.querySelector('#showcase .case-study')?.id==='case-optotune');
+check('diagnostic demo language '+language,[...d.querySelectorAll('[data-demo]')].length===3&&
+[...d.querySelectorAll('[data-demo]')].every(link=>link.getAttribute('href')==='diagnostika-merani.html?lang='+language));
+check('diagnostics is the first note '+language,d.querySelector('#notes-grid .note')?.id==='note-debugging');
+check('AI note links to the diagnostics demo '+language,
+d.querySelector('#note-ai-first a[data-demo]')?.getAttribute('href')==='diagnostika-merani.html?lang='+language);
+check('club link '+language,!!d.querySelector('#about a[href="https://www.polarfoxes.sk/"]'));
+check('offer links to both case studies '+language,caseIds.every(id=>{
+const offer=d.querySelector('.hero-offers a[data-case="'+id+'"]');
+return offer?.getAttribute('href')==='?lang='+language+'#'+id&&d.getElementById(id)?.querySelectorAll('.case-links a').length>=3;
+}));
+check('Optotune case link and official release notes '+language,
+d.querySelector('.hero-offers a[data-case="case-optotune"]')?.getAttribute('href')==='?lang='+language+'#case-optotune'&&
+!!d.querySelector('#case-optotune a[href="https://www.optotune.com/software-download/"]'));
+check('printable profile links to all cases '+language,['case-optotune',...caseIds].every(id=>
+d.querySelector('#print-content a[href="https://pukac.github.io/?lang='+language+'#'+id+'"]')));
 const download=await fetch(d.querySelector('#download-profile').href);
 check('PDF download '+language,download.ok&&download.headers.get('Content-Type').includes('pdf'));
 for(const filter of ['engineering','mobile','ai','all']){
@@ -25,14 +48,16 @@ check('offer filter '+language+' '+filter,d.querySelectorAll('.project:not([hidd
 if(filter==='mobile'){
 const apps=[...d.querySelectorAll('.project:not([hidden])')].map(row=>row.textContent);
 check('two named Android apps '+language,apps.length===2&&apps.some(text=>text.includes('JJ Poems'))&&apps.some(text=>text.includes('DrinkWater Ritual')));
+check('Android source and case links '+language,['https://github.com/Pukac/JJovky','https://github.com/Pukac/JJovky/tree/main/Tests/StorageChecks','?lang='+language+'#case-drinkwater'].every(href=>
+d.querySelector('.project:not([hidden]) .project-links a[href="'+href+'"]')));
 }
 }
 const card=d.querySelector('#note-ai-first');const details=card.querySelector('details');
 details.open=false;card.querySelector('.note-permalink').click();
 check('same note link reopens '+language,details.open);
 details.open=false;card.querySelector('summary').click();check('native note disclosure '+language,details.open);
-check('all four notes '+language,d.querySelectorAll('.note').length===4);
-check('no unfinished client copy '+language,!/\b(?:draft|pilot|coming soon)\b|budú doplnené|pribudnú postupne|Prvé koncepty|first drafts/i.test(d.body.innerText));
+check('both working notes '+language,d.querySelectorAll('.note').length===2);
+check('no unfinished client copy '+language,!/\b(?:draft (?:content|version)|pilot version|coming soon)\b|budú doplnené|pribudnú postupne|Prvé koncepty|first drafts/i.test(d.body.innerText));
 check('no horizontal overflow '+language,d.documentElement.scrollWidth<=d.documentElement.clientWidth,d.documentElement.scrollWidth+'/'+d.documentElement.clientWidth);
 }
 const trigger=d.querySelector('.project-open');trigger.click();

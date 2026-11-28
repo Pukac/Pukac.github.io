@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f5f2e9">
-<meta name="description" content="Softvérový vývoj v C#/.NET a Pythone, AI automatizácie a webové riešenia. Ján Janda — full remote B2B spolupráca pre tímy aj konkrétne projekty.">
-<title>Ján Janda — Softvér, AI a weby | Full remote B2B</title>
+<meta name="description" content="Desktop applications, device integrations and data tools in C#/.NET and Python. AI-assisted development, diagnostics and documentation. Remote B2B.">
+<title>Ján Janda | C#/.NET, Python &amp; Practical AI</title>
 <meta property="og:type" content="website">
-<meta property="og:title" content="Ján Janda — Softvér, AI a weby | Full remote B2B">
-<meta property="og:description" content="Softvérový vývoj v C#/.NET a Pythone, AI automatizácie a webové riešenia. Ján Janda — full remote B2B spolupráca pre tímy aj konkrétne projekty.">
+<meta property="og:title" content="Ján Janda | C#/.NET, Python &amp; Practical AI">
+<meta property="og:description" content="Desktop applications, device integrations and data tools in C#/.NET and Python. AI-assisted development, diagnostics and documentation. Remote B2B.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='20' fill='%234c5844'/%3E%3Cpath d='M13 26V15h4v9q0 7-7 4M23 26V15h4v9q0 7-7 4' fill='none' stroke='%23f5f2e9' stroke-width='2'/%3E%3C/svg%3E">
 <style>
 /* Portfolio styles. Later scoped refinements preserve the incumbent cascade. */
@@ -262,11 +262,6 @@ svg {
   border-bottom: 1px solid var(--line);
 }
 
-.contact-hint {
-  margin: 12px 0 0;
-  color: var(--muted);
-  font-size: 13px;
-}
 
 .hero-offers {
   position: relative;
@@ -301,11 +296,6 @@ svg {
   margin: 12px 0 14px;
 }
 
-.offer-tags {
-  font: 12px/1.6 var(--mono);
-  color: var(--olive);
-  margin: 0 0 19px;
-}
 
 .offer-link {
   min-height: 44px;
@@ -323,41 +313,10 @@ svg {
   border-color: var(--olive);
 }
 
-.hero-foot {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 24px;
-  border-top: 1px solid var(--line);
-  padding: 22px 0;
-  font-size: 13px;
-  color: var(--muted);
-}
 
-.hero-evidence {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px 15px;
-  margin: 0;
-}
 
-.hero-evidence .eyebrow {
-  font-size: 12px;
-  color: var(--olive);
-}
 
-.hero-approach {
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: 15px;
-}
 
-.scroll-link {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
 
 .nav .contact-nav {
   color: var(--olive);
@@ -370,8 +329,8 @@ svg {
 
 .section-top {
   display: grid;
-  grid-template-columns: 1fr 1.18fr;
-  gap: 9%;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(28px, 6vw, 80px);
   margin-bottom: 47px;
 }
 
@@ -484,34 +443,9 @@ h2 {
   margin: 22px 0 0;
 }
 
-.mindset {
-  background: #e8eade;
-  margin: 20px calc(-1 * var(--gutter));
-  padding: 56px var(--gutter);
-  display: grid;
-  grid-template-columns: 1fr 1.5fr;
-  gap: 8%;
-  align-items: center;
-}
 
-.mindset-label {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  color: var(--olive);
-}
 
-.mindset blockquote {
-  font: clamp(26px,2.8vw,38px)/1.4 var(--serif);
-  letter-spacing: -.02em;
-  margin: 0;
-  max-width: 660px;
-}
 
-.mindset-label .eyebrow {
-  max-width: 150px;
-  line-height: 1.9;
-}
 
 .notes-grid {
   display: grid;
@@ -548,32 +482,9 @@ h2 {
   margin: 0 0 22px;
 }
 
-.about {
-  border-top: 1px solid var(--line);
-  display: grid;
-  grid-template-columns: .9fr 1.1fr;
-  gap: 12%;
-  padding-top: 90px;
-}
 
-.about-copy>p {
-  color: var(--muted);
-  font-size: 15px;
-  line-height: 1.8;
-}
 
-.personal-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 20px;
-  color: var(--olive);
-  margin: 27px 0;
-}
 
-.personal-tags span {
-  padding-bottom: 5px;
-  border-bottom: 1px solid #c8ccbb;
-}
 
 .profile-button {
   margin-top: 9px;
@@ -739,9 +650,6 @@ dialog::backdrop {
     font-size: 23px;
   }
 
-  .about {
-    gap: 7%;
-  }
 }
 
 @media (max-width:700px) {
@@ -793,15 +701,7 @@ dialog::backdrop {
     margin-bottom: 25px;
   }
 
-  .hero-foot {
-    align-items: flex-start;
-    font-size: 10px;
-    padding: 19px 0;
-  }
 
-  .scroll-link {
-    white-space: nowrap;
-  }
 
   .section {
     padding: 65px 0;
@@ -833,7 +733,7 @@ dialog::backdrop {
     font-size: 23px;
   }
 
-  .project-desc {
+  .project-copy {
     grid-row: 2;
     grid-column: 1;
   }
@@ -852,26 +752,9 @@ dialog::backdrop {
     font-size: 13px;
   }
 
-  .mindset {
-    grid-template-columns: 1fr;
-    padding-top: 35px;
-    padding-bottom: 37px;
-    gap: 23px;
-    margin-top: 5px;
-  }
 
-  .mindset-label {
-    gap: 12px;
-  }
 
-  .mindset-label .eyebrow {
-    max-width: none;
-    font-size: 10px;
-  }
 
-  .mindset blockquote {
-    font-size: 28px;
-  }
 
   .notes-grid {
     grid-template-columns: 1fr;
@@ -886,11 +769,6 @@ dialog::backdrop {
     margin-bottom: 14px;
   }
 
-  .about {
-    grid-template-columns: 1fr;
-    padding-top: 60px;
-    gap: 35px;
-  }
 
   .footer {
     align-items: flex-start;
@@ -938,9 +816,6 @@ dialog::backdrop {
     gap: 16px;
   }
 
-  .hero-foot .scroll-link {
-    display: none;
-  }
 }
 
 @media (max-width:1100px) {
@@ -961,9 +836,6 @@ dialog::backdrop {
     font-size: clamp(54px,6.3vw,72px);
   }
 
-  .hero-approach {
-    display: none;
-  }
 
   .nav {
     gap: 22px;
@@ -1004,9 +876,6 @@ dialog::backdrop {
     font-size: 30px;
   }
 
-  .hero-foot {
-    align-items: flex-start;
-  }
 }
 
 @media (max-width:600px) {
@@ -1044,23 +913,9 @@ dialog::backdrop {
     min-height: 0;
   }
 
-  .offer-tags {
-    margin-bottom: 18px;
-  }
 
-  .hero-foot {
-    gap: 18px;
-    font-size: 10px;
-  }
 
-  .hero-evidence {
-    max-width: 220px;
-  }
 
-  .hero-foot .scroll-link {
-    white-space: normal;
-    min-width: 95px;
-  }
 
   .nav {
     gap: 13px;
@@ -1089,9 +944,6 @@ dialog::backdrop {
     gap: 10px 18px;
   }
 
-  .hero-foot .scroll-link {
-    display: none;
-  }
 
   .hero-offers {
     padding-right: 20px;
@@ -1184,47 +1036,14 @@ dialog::backdrop {
 
 .showcase-body {
   display: grid;
-  grid-template-columns: 1fr 1.18fr;
-  gap: 9%;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(28px, 6vw, 80px);
   align-items: stretch;
 }
 
-.showcase-visual {
-  background: var(--olive);
-  color: var(--paper);
-  padding: 32px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  min-height: 370px;
-  position: relative;
-  overflow: hidden;
-}
 
-.showcase-visual:after {
-  content: "";
-  position: absolute;
-  width: 380px;
-  height: 380px;
-  border: 1px solid #f5f2e92b;
-  border-radius: 50%;
-  right: -140px;
-  top: -150px;
-  box-shadow: 0 0 0 30px #f5f2e909,0 0 0 60px #f5f2e908;
-}
 
-.showcase-monogram {
-  font: 150px/1 var(--serif);
-  letter-spacing: -.04em;
-  position: relative;
-}
 
-.showcase-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 14px;
-  font: 10px var(--mono);
-}
 
 .showcase-story {
   display: grid;
@@ -1236,7 +1055,7 @@ dialog::backdrop {
   padding-top: 15px;
 }
 
-.story-step h3 {
+.story-step h4 {
   color: var(--olive);
   margin: 0 0 10px;
 }
@@ -1248,51 +1067,12 @@ dialog::backdrop {
   line-height: 1.8;
 }
 
-.showcase-bottom {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  border-bottom: 1px solid var(--line);
-  padding: 25px 0;
-  font-size: 11px;
-  color: var(--muted);
-}
 
-.collaboration {
-  border-bottom: 1px solid var(--line);
-}
 
-.process-grid {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 35px;
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
 
-.process-grid li {
-  border-top: 1px solid var(--line);
-  padding-top: 20px;
-}
 
-.step-num {
-  color: var(--olive);
-}
 
-.process-grid h3 {
-  font: 27px/1.2 var(--serif);
-  letter-spacing: -.025em;
-  margin: 18px 0 12px;
-}
 
-.process-grid p {
-  font-size: 15px;
-  color: var(--muted);
-  line-height: 1.8;
-  margin: 0;
-}
 
 .note h3 {
   max-width: 400px;
@@ -1456,25 +1236,11 @@ dialog::backdrop {
 @media (max-width:850px) {
   .showcase-body {
     gap: 5%;
-    grid-template-columns: 1fr 1.2fr;
   }
 
-  .showcase-visual {
-    min-height: 340px;
-  }
 
-  .showcase-monogram {
-    font-size: 120px;
-  }
 
-  .showcase-bottom {
-    align-items: flex-start;
-    flex-direction: column;
-  }
 
-  .process-grid {
-    gap: 22px;
-  }
 
   .contact-section {
     gap: 6%;
@@ -1487,25 +1253,13 @@ dialog::backdrop {
     gap: 30px;
   }
 
-  .showcase-visual {
-    min-height: 270px;
-  }
 
-  .showcase-monogram {
-    font-size: 120px;
-  }
 
-  .process-grid, .notes-grid {
+  .notes-grid {
     grid-template-columns: 1fr;
   }
 
-  .process-grid {
-    gap: 28px;
-  }
 
-  .process-grid h3 {
-    margin-top: 10px;
-  }
 
   .contact-section {
     margin-top: 55px;
@@ -1517,13 +1271,7 @@ dialog::backdrop {
     gap: 35px;
   }
 
-  .showcase-bottom .actions {
-    gap: 10px;
-  }
 
-  .showcase-bottom .text-link {
-    font-size: 11px;
-  }
 
   .note h3 {
     font-size: 29px;
@@ -1694,42 +1442,24 @@ dialog::backdrop {
   max-width: 70ch;
 }
 
-.story-step h3 {
+.story-step h4 {
   font: 600 14px/1.5 var(--sans);
 }
 
-.mindset-label .eyebrow {
-  font: 14px/1.6 var(--sans);
-  text-transform: none;
-  letter-spacing: 0;
-}
 
-.showcase-tags {
-  font-size: 12px;
-  line-height: 1.6;
-}
 
-.showcase-bottom, .footer {
+.footer {
   font-size: 13px;
 }
 
-.footer-right a, .scroll-link {
+.footer-right a {
   min-height: 44px;
   display: inline-flex;
   align-items: center;
 }
 
-.personal-tags {
-  font: 13px/1.7 var(--sans);
-}
 
-.about-heading {
-  align-self: start;
-}
 
-.about-copy>p:first-child {
-  margin-top: 0;
-}
 
 dialog {
   scrollbar-color: #adb49d var(--paper);
@@ -1821,14 +1551,7 @@ dialog {
     margin-bottom: 18px;
   }
 
-  .hero-evidence {
-    max-width: none;
-    font-size: 13px;
-  }
 
-  .hero-foot .scroll-link {
-    display: none;
-  }
 
   .project {
     column-gap: 16px;
@@ -1843,21 +1566,9 @@ dialog {
     max-width: none;
   }
 
-  .hero-foot {
-    font-size: 13px;
-  }
 
-  .mindset-label {
-    order: 2;
-  }
 
-  .mindset blockquote {
-    order: 1;
-  }
 
-  .about {
-    gap: 28px;
-  }
 
   .footer {
     font-size: 12px;
@@ -1883,13 +1594,7 @@ dialog {
     max-width: none;
   }
 
-  .showcase-bottom .text-link {
-    font-size: 14px;
-  }
 
-  .showcase-tags {
-    font-size: 12px;
-  }
 }
 
 @media (max-width:380px) {
@@ -1904,6 +1609,211 @@ dialog {
 
   .intro-line {
     font-size: 13px;
+  }
+}
+/* Give the work examples the same prominence in both languages. */
+.hero {
+  min-height: auto;
+  padding-block: clamp(52px, 7vw, 100px);
+}
+
+.hero h1 {
+  font-size: clamp(2.25rem, 4.4vw, 4.55rem);
+  line-height: 1.08;
+}
+
+.hero h1 em {
+  font-size: .86em;
+}
+
+
+.showcase > h2 {
+  margin: 0 0 clamp(26px, 4vw, 48px);
+}
+
+.case-study {
+  border-top: 2px solid var(--olive);
+  padding-top: 20px;
+  scroll-margin-top: 24px;
+}
+
+.professional-case {
+  grid-column: 1 / -1;
+}
+
+.secondary-offer-link {
+  display: block;
+  width: fit-content;
+  padding-block: 9px;
+  min-height: 44px;
+  color: var(--olive);
+  font-size: .875rem;
+  text-decoration: underline;
+  text-underline-offset: .23em;
+}
+
+@media (min-width: 850px) {
+  .professional-case .showcase-story {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.case-next {
+  margin-top: 14px;
+}
+
+#about .about-intro {
+  margin-bottom: 22px;
+}
+
+#about .about-ai {
+  margin-top: 10px;
+}
+
+.club-heading {
+  font: 1.5rem/1.25 var(--serif);
+  margin: 0 0 8px;
+}
+
+#about .case-links {
+  margin-bottom: 10px;
+}
+
+.case-study h3 {
+  color: var(--ink);
+  font: clamp(1.55rem, 3vw, 2.2rem)/1.15 var(--serif);
+  margin: 0 0 6px;
+}
+
+.case-study header p {
+  color: var(--muted);
+  font-size: .875rem;
+  margin: 0 0 20px;
+}
+
+.story-step p {
+  font-size: .95rem;
+  line-height: 1.65;
+}
+
+.case-links, .project-links {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.2rem;
+}
+
+.case-links {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+}
+
+.case-links a, .project-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--olive);
+  font-size: .875rem;
+  text-decoration: underline;
+  text-underline-offset: .23em;
+}
+
+.case-links a:hover, .project-links a:hover {
+  color: var(--ink);
+}
+
+@media (max-width: 850px) {
+  .hero {
+    padding-block: 36px 24px;
+  }
+}
+
+@media (max-width: 680px) {
+  .showcase-body {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
+.hero {
+  padding-block: clamp(30px, 5vw, 70px);
+}
+
+.showcase,
+.compact-section {
+  padding-block: clamp(34px, 5vw, 70px);
+}
+
+.compact-section {
+  border-top: 1px solid var(--line);
+}
+
+.compact-section > h2,
+.showcase > h2 {
+  margin: 0 0 22px;
+}
+
+.showcase-body,
+.experience-list {
+  gap: clamp(24px, 4vw, 48px);
+}
+
+.experience-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.experience-list h3 {
+  font: 1.5rem/1.25 var(--serif);
+  margin: 0 0 8px;
+}
+
+.experience-list p,
+.case-summary,
+.compact-copy {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.compact-copy {
+  max-width: 58ch;
+}
+
+.extra-content {
+  margin-top: 14px;
+}
+
+.extra-content > summary,
+.case-disclosure > summary {
+  cursor: pointer;
+  color: var(--olive);
+  padding-block: 10px;
+  min-height: 44px;
+  width: fit-content;
+}
+
+.extra-content > summary:focus-visible,
+.case-disclosure > summary:focus-visible {
+  outline: 2px solid var(--wood);
+  outline-offset: 4px;
+}
+
+.case-disclosure {
+  margin-top: 8px;
+}
+
+.case-disclosure[open] > summary,
+.extra-content[open] > summary {
+  margin-bottom: 12px;
+}
+
+.case-links {
+  margin-top: 0;
+}
+
+@media (max-width: 680px) {
+  .experience-list {
+    grid-template-columns: 1fr;
   }
 }
 </style>
@@ -1922,94 +1832,256 @@ dialog {
 <main id="main">
  <section class="hero" aria-labelledby="hero-title">
   <div class="hero-text">
-   <h1 id="hero-title" data-html="heroTitle">Softvér.<br>AI a weby.<br><em>Pre váš projekt.</em></h1>
+   <h1 id="hero-title" data-html="heroTitle">Vývoj softvéru<br><em>a praktické využitie AI</em></h1>
    <p class="intro-line"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg><span data-t="heroEyebrow">Full remote · B2B spolupráca</span></p>
-   <p class="hero-copy" data-html="heroCopy">Som <strong>Ján Janda.</strong> Ponúkam softvérový vývoj aj AI automatizácie a webové riešenia. Ako technická posila vášho tímu alebo partner pre konkrétne zadanie.</p>
+   <p class="hero-copy" data-html="heroCopy">Vyvíjam desktopové aplikácie, integrácie zariadení a nástroje na spracovanie dát v C#/.NET a Pythone. Vytvoril som aj vlastné Android a webové projekty. AI denne používam pri implementácii, diagnostike, dokumentácii a vizualizácii dát.</p>
    <div class="actions">
-    <a href="https://www.linkedin.com/in/j%C3%A1n-janda-0052a4221/" class="primary" target="_blank" rel="noopener noreferrer"><span data-t="contactCta">Preberme spoluprácu</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg><span class="sr-only" data-t="externalTab">otvorí sa v novej karte</span></a>
-    <a href="#work" class="text-link" data-track="all"><span data-t="seeWork">Pozrieť moje zameranie</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+    <a href="https://www.linkedin.com/in/j%C3%A1n-janda-0052a4221/" class="primary" target="_blank" rel="noopener noreferrer"><span data-t="contactCta">Kontakt cez LinkedIn</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg><span class="sr-only" data-t="externalTab">otvorí sa v novej karte</span></a>
+    <a href="?lang=sk#showcase" class="text-link" data-case="showcase"><span data-t="seeWork">Pozrieť vybrané projekty</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
    </div>
-   <p class="contact-hint" data-t="contactHint">Spojme sa cez LinkedIn</p>
   </div>
   <div class="hero-offers">
-   <p class="sr-only" data-t="offersLabel">Dva smery. Jeden partner.</p>
    <article class="offer">
     <div class="offer-body">
      <h2 data-t="softwareTitle">Softvérový vývoj</h2>
-     <p class="offer-copy" data-t="softwareCopy">Desktopové a Android aplikácie, Python nástroje a integrácie. Od vývoja po diagnostiku a zrozumiteľné odovzdanie.</p>
-     <p class="offer-tags" data-t="softwareTags">C# / .NET / Python / Android</p>
-     <a href="#work" class="offer-link" data-track="engineering"><span data-t="softwareLink">Softvérové zameranie</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+     <p class="offer-copy" data-t="softwareCopy">Desktop, Android a web. Pri technickom softvéri sa venujem aj migráciám .NET, SDK a integrácii zariadení.</p>
+     <a href="?lang=sk#case-optotune" class="offer-link" data-case="case-optotune"><span data-t="optotuneCaseLink">Modernizácia Optotune Cockpit</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+     <a href="?lang=sk#case-drinkwater" class="secondary-offer-link" data-case="case-drinkwater" data-t="softwareLink">Prípadová štúdia DrinkWater Ritual</a>
     </div>
    </article>
    <article class="offer">
     <div class="offer-body">
-     <h2 data-t="aiTitle">AI automatizácie a weby</h2>
-     <p class="offer-copy" data-t="aiCopy">Automatizácia opakovaných úloh, praktické využitie AI a webové riešenia. Od zadania k použiteľnému výstupu.</p>
-     <p class="offer-tags" data-t="aiTags">Automatizácie / AI / Weby</p>
-     <a href="#work" class="offer-link" data-track="ai"><span data-t="aiLink">AI v praxi</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+     <h2 data-t="aiTitle">AI v pracovných postupoch</h2>
+     <p class="offer-copy" data-t="aiCopy">AI používam pri vývoji, príprave návodov a vyhodnocovaní meraní. Pri diagnostických nástrojoch overujem závery voči vstupným údajom.</p>
+     <a href="diagnostika-merani.html?lang=sk" data-demo class="text-link" data-t="demoLink">Otvoriť ukážku so syntetickými meraniami</a>
+     <a href="?lang=sk#case-ai-sites" class="offer-link" data-case="case-ai-sites"><span data-t="aiLink">Prípadová štúdia AI SITES</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
     </div>
    </article>
   </div>
  </section>
- <div class="hero-foot">
-  <p class="hero-evidence"><span class="eyebrow" data-t="heroEvidenceLabel">Z praxe</span><span data-t="heroEvidence">Softvér pre optické zariadenia v Optotune.</span></p>
-  <span class="hero-approach" data-t="heroApproach">Porozumieť. Navrhnúť. Overiť.</span>
-  <a class="scroll-link" href="#work" data-track="all"><span data-t="scroll">Práca a skúsenosti</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
- </div>
 
- <section id="work" class="section" aria-labelledby="work-title">
-  <div class="section-top"><div><h2 id="work-title" data-html="workTitle">Od kódu<br>k reálnemu svetu.</h2><p class="section-caption" data-t="workLabel">Skúsenosti a zameranie</p></div><p class="section-intro" data-t="workIntro">Od softvéru pre optické zariadenia a personalizáciu čipov po vlastné Android aplikácie a praktické AI. Pri jednotlivých témach nájdete môj konkrétny prínos, technológie a spôsob práce.</p></div>
+
+ <section id="showcase" class="section showcase" aria-labelledby="showcase-title">
+  <h2 id="showcase-title" data-t="casesTitle">Vybrané projekty</h2>
+  <div class="showcase-body">
+   <article id="case-optotune" class="case-study professional-case" aria-labelledby="case-optotune-title">
+    <header>
+     <h3 id="case-optotune-title" data-t="optotuneCaseTitle">Modernizácia a údržba Optotune Cockpit</h3>
+     <p data-t="optotuneCaseType">Desktopový softvér pre optické zariadenia a kamery</p>
+    </header>
+    <p class="case-summary" data-t="optotuneCaseSummary">Previedol som Cockpit z .NET Framework na .NET 10. Doplnil som hlásenia pádov a pokračujem v údržbe aplikácie, ktorá obsluhuje optické zariadenia a kamery.</p>
+    <details class="case-disclosure">
+     <summary data-t="caseDetails">Ako som to riešil</summary>
+    <div class="showcase-story">
+     <div class="story-step"><h4 data-t="caseBriefTitle">Zadanie</h4><p data-t="optotuneCaseBrief">Modernizovať desktopovú aplikáciu a ďalej rozširovať podporu zariadení.</p></div>
+     <div class="story-step"><h4 data-t="caseRoleTitle">Moje riešenie</h4><p data-t="optotuneCaseRole">Zodpovedám za vývoj a údržbu Cockpitu v C# a WPF. Pracujem aj na C# knižniciach a integračných testoch, ktoré pomocou skriptov overujú funkcie na pripojených zariadeniach.</p></div>
+     <div class="story-step"><h4 data-t="caseResultTitle">Výsledok a overenie</h4><p data-t="optotuneCaseResult">Vydanie 1.0.9659 potvrdzuje prechod na .NET 10, zlepšenia pri kamerách a rozšírenie hlásení pádov. Podrobnejšie hlásenia od používateľov mi pomohli nájsť príčiny chýb.</p></div>
+    </div>
+    <p class="compact-copy case-next" data-t="optotuneCaseNext">Aktuálne vyvíjam C# knižnicu pre integráciu kamier.</p>
+    </details>
+    <ul class="case-links">
+     <li><a href="https://www.optotune.com/software-download/" data-t="optotuneDownloadLink">Verejné poznámky k vydaniu Optotune</a></li>
+    </ul>
+   </article>
+   <article id="case-drinkwater" class="case-study" aria-labelledby="case-drinkwater-title">
+    <header>
+     <h3 id="case-drinkwater-title" data-t="drinkCaseTitle">DrinkWater Ritual</h3>
+     <p data-t="drinkCaseType">Android aplikácia a samostatný webový prototyp</p>
+    </header>
+    <p class="case-summary" data-t="drinkCaseSummary">Aplikácia eviduje pitný režim aj offline. Pri zmene nastavení zachová novšie záznamy.</p>
+    <details class="case-disclosure">
+     <summary data-t="caseDetails">Ako som to riešil</summary>
+    <div class="showcase-story">
+     <div class="story-step"><h4 data-t="caseBriefTitle">Zadanie</h4><p data-t="drinkCaseBrief">Zaznamenávať pitný režim a nastaviť pripomienky aj bez pripojenia.</p></div>
+     <div class="story-step"><h4 data-t="caseRoleTitle">Moje riešenie</h4><p data-t="drinkCaseRole">Vytvoril som Android aplikáciu v C#. Pred každou zmenou úložisko načíta aktuálne údaje, aby úprava pripomienok zachovala nové záznamy.</p></div>
+     <div class="story-step"><h4 data-t="caseResultTitle">Výsledok a overenie</h4><p data-t="drinkCaseResult">Android verzia podporuje export CSV a obnovu zo zálohy JSON. Kontroly dát pokrývajú súbežné zápisy, poškodené údaje a obnovu.</p></div>
+    </div>
+    </details>
+    <ul class="case-links">
+     <li><a href="https://github.com/Pukac/DrinkWater" data-t="sourceLink">Zdrojový kód</a></li>
+     <li><a href="https://github.com/Pukac/DrinkWater/blob/main/docs/ARCHITECTURE.md" data-t="drinkDocsLink">Architektúra DrinkWater</a></li>
+     <li><a href="https://github.com/Pukac/DrinkWater/tree/main/verification/DataChecks" data-t="drinkChecksLink">Kontroly dát DrinkWater</a></li>
+    </ul>
+   </article>
+   <article id="case-ai-sites" class="case-study" aria-labelledby="case-ai-sites-title">
+    <header id="note-web-next-step">
+     <h3 id="case-ai-sites-title" data-t="showcaseTitle">Portfólio AI SITES</h3>
+     <p data-t="showcaseLabel">Vlastný web na GitHub Pages</p>
+    </header>
+    <p class="case-summary" data-t="webCaseSummary">Dvojjazyčný web s ukážkami práce, zdieľateľnými odkazmi a PDF profilmi.</p>
+    <details class="case-disclosure">
+     <summary data-t="caseDetails">Ako som to riešil</summary>
+    <div class="showcase-story">
+     <div class="story-step"><h4 data-t="caseBriefTitle">Zadanie</h4><p data-t="showcaseBrief">Ukázať dva smery spolupráce a sprístupniť projekty v oboch jazykoch.</p></div>
+     <div class="story-step"><h4 data-t="caseRoleTitle">Moje riešenie</h4><p data-t="showcaseBuild">Vybral som projekty a určil štruktúru webu. AI som použil pri písaní textu, návrhu rozloženia a implementácii.</p></div>
+     <div class="story-step"><h4 data-t="caseResultTitle">Výsledok a overenie</h4><p data-t="showcaseVerify">Overil som prepínanie jazykov, odkazy, ovládanie klávesnicou a rozloženie na mobile.</p></div>
+    </div>
+    </details>
+    <ul class="case-links">
+     <li><a href="https://github.com/Pukac/Pukac.github.io" data-t="portfolioSourceLink">Zdroj portfólia</a></li>
+     <li><a href="https://github.com/Pukac/Pukac.github.io/tree/master/tests" data-t="portfolioChecksLink">Testy portfólia</a></li>
+     <li><a href="?lang=en#case-ai-sites" id="showcase-language" data-t="showcaseTry">Vyskúšať anglickú verziu webu</a></li>
+    </ul>
+   </article>
+  </div>
+ </section>
+
+ <section id="ai-workflows" class="section compact-section" aria-labelledby="ai-workflows-title">
+  <h2 id="ai-workflows-title" data-t="aiSectionTitle">Od meraní k diagnostike</h2>
+  <p class="compact-copy" data-t="aiSectionCopy">Z nameraných údajov sa dá pripraviť HTML report na mieru. Python vyhodnotí merania a označí odchýlky. AI pomôže navrhnúť zhrnutie a výsledok porovnám s pôvodnými hodnotami.</p>
+  <a href="diagnostika-merani.html?lang=sk" data-demo class="text-link" data-t="demoLink">Otvoriť ukážku so syntetickými meraniami</a>
+ </section>
+
+ <section id="work" class="section compact-section" aria-labelledby="work-title">
+  <h2 id="work-title" data-t="workTitle">Pracovné skúsenosti</h2>
+  <div class="experience-list">
+   <article><h3>Optotune</h3><p data-t="experienceOptotune">Zodpovedám za vývoj a údržbu Cockpitu v C# a WPF vrátane SDK a inštalátorov. Vyvíjam aj softvér na testovanie a kalibráciu zariadení.</p></article>
+   <article><h3>Muehlbauer</h3><p data-t="experienceMuehlbauer">Vyvíjal som softvér v C# a C++ na personalizáciu čipov a overovanie zapísaných údajov pri výrobe preukazov totožnosti.</p></article>
+  </div>
+  <details id="experience-more" class="extra-content">
+   <summary data-t="experienceMore">Ďalšie projekty</summary>
   <div class="filters" role="group" aria-label="Filtrovať témy" id="filters"></div><noscript><p class="small-note">Všetky témy a poznámky sú dostupné aj bez JavaScriptu. PDF profil si môžete stiahnuť v sekcii O mne.</p></noscript>
   <p id="filter-status" class="sr-only" aria-live="polite"></p>
-  <div class="projects" id="projects"><article class="project"><div class="project-title"><h3>Softvér pre svet optiky</h3><span class="tag">Optotune Cockpit · C# · WPF</span></div><p class="project-desc">Desktopové aplikácie na mieste, kde sa kód stretáva so zariadením.</p><details><summary aria-label="Viac o téme: Softvér pre svet optiky">+</summary><p>Pracujem s desktopovým softvérom Optotune Cockpit a jeho ekosystémom. Moje témy zahŕňajú WPF, komunikáciu so zariadeniami, závislosti, inštalátory a modernizáciu .NET.</p></details></article><article class="project"><div class="project-title"><h3>Softvér pre čipy a identifikačné doklady</h3><span class="tag">Muehlbauer · C# · C++ · RFID</span></div><p class="project-desc">Predchádzajúca skúsenosť s kódovaním a personalizáciou čipov pre doklady, elektronické pasy a vodičské preukazy.</p><details><summary aria-label="Viac o téme: Softvér pre čipy a identifikačné doklady">+</summary><p>V Muehlbauer som vyvíjal C#/C++ knižnice a nástroje na inicializáciu a personalizáciu čipov pre identifikačné doklady, elektronické pasy, vodičské preukazy a ďalšie smart karty. Riešenia prepájali personalizačné stroje, čítačky a požiadavky konkrétneho projektu.</p></details></article><article class="project"><div class="project-title"><h3>JJ Poems — vlastný zápisník pre Android</h3><span class="tag">Vlastná aplikácia · .NET MAUI · C# · XAML</span></div><p class="project-desc">Osobné texty, myšlienky a poézia v aplikácii s lokálnymi profilmi, kalendárom a zálohovaním.</p><details><summary aria-label="Viac o téme: JJ Poems — vlastný zápisník pre Android">+</summary><p>Moja vlastná Android aplikácia na zachytávanie myšlienok, zápiskov a poézie. Implementoval som rýchly zápis, obnovu rozpracovaných textov, lokálne profily, mesačný kalendár a JSON export/import.</p></details></article><article class="project"><div class="project-title"><h3>DrinkWater Ritual — vlastná Android aplikácia</h3><span class="tag">Vlastná aplikácia · .NET for Android · C# · PWA</span></div><p class="project-desc">Zaznamenávanie pitného režimu s dennými cieľmi, históriou, pripomienkami a exportom dát.</p><details><summary aria-label="Viac o téme: DrinkWater Ritual — vlastná Android aplikácia">+</summary><p>Vlastná aplikácia na zapisovanie pitného režimu, vytvorená v C# a .NET for Android. Obsahuje rýchly zápis, denné ciele, históriu a štatistiky, systémové aj vlastné pripomienky a lokálne ukladanie s CSV exportom a JSON zálohou.</p></details></article><article class="project"><div class="project-title"><h3>Automatizačné stroje, čítačky a tlačiarne</h3><span class="tag">Muehlbauer · C++ · C# WinForms · SQL</span></div><p class="project-desc">Riadenie strojových procesov a integrácie zariadení od servisného rozhrania po tlač štítkov.</p><details><summary aria-label="Viac o téme: Automatizačné stroje, čítačky a tlačiarne">+</summary><p>Moja predchádzajúca práca zahŕňala procesné riadenie automatizačných strojov v C++, komunikáciu s Beckhoff PLC cez TCP/IP a servisné rozhrania v C# WinForms. Pracoval som s konfiguráciou strojov a stavovými diagramami procesných modulov.</p></details></article><article class="project"><div class="project-title"><h3>Zariadenie, ktoré si rozumie s kódom</h3><span class="tag">SDK · Python · C#</span></div><p class="project-desc">Ovládanie optických komponentov, integrácie a hľadanie príčin výpadkov.</p><details><summary aria-label="Viac o téme: Zariadenie, ktoré si rozumie s kódom">+</summary><p>Venujem sa SDK a integračným úlohám pre riadiace dosky ICC a MRE. Prepájam aplikačný kód s komunikáciou a správaním fyzického zariadenia.</p></details></article><article class="project"><div class="project-title"><h3>Od snímky k meraniu</h3><span class="tag">Kamery · OpenCV · Automatizácia</span></div><p class="project-desc">Integrácia kamier, spracovanie obrazu a zrozumiteľné meracie dáta.</p><details><summary aria-label="Viac o téme: Od snímky k meraniu">+</summary><p>Pracujem s kamerami a meracími nástrojmi, od zachytenia obrazu po jeho spracovanie a vyhodnotenie. Súčasťou práce sú aj grafy a porovnávanie meraní.</p></details></article><article class="project"><div class="project-title"><h3>Jednoduchší prvý štart</h3><span class="tag">Python · VS Code · Onboarding</span></div><p class="project-desc">Príprava prostredia a pracovných postupov, v ktorých sa dá vyznať.</p><details><summary aria-label="Viac o téme: Jednoduchší prvý štart">+</summary><p>Pripravujem návody a pomocné skripty pre nastavenie Pythonu, projektového prostredia a vývojových nástrojov. Cieľom je, aby nový používateľ vedel spustiť prvý príklad a overiť si nastavenie.</p></details></article><article class="project"><div class="project-title"><h3>AI, s ktorým sa dá začať</h3><span class="tag">Codex · Copilot · Zdieľanie skúseností</span></div><p class="project-desc">Praktické príklady a návody pre kolegov, ktorí s AI ešte len začínajú.</p><details><summary aria-label="Viac o téme: AI, s ktorým sa dá začať">+</summary><p>Pripravujem podklady pre praktické používanie Codexu a Copilotu: prvé úlohy, nastavenie nástrojov a zrozumiteľné pracovné postupy. Venujem sa aj pravidlám zodpovedného používania AI.</p></details></article><article class="project"><div class="project-title"><h3>Priestor rásť aj na ihrisku</h3><span class="tag">Polar Foxes Sereď · Florbal</span></div><p class="project-desc">Tréningy detí, tímová spolupráca a každodenný život klubu.</p><details><summary aria-label="Viac o téme: Priestor rásť aj na ihrisku">+</summary><p>V Polar Foxes Sereď sa venujem florbalovému trénerstvu a klubovým aktivitám. Pripravujem tréningy, rozvíjam individuálne zručnosti a pomáham s komunikáciou a obsahom pre klub.</p></details></article></div>
-  <p class="small-note" data-t="workNote">Skúsenosti z Optotune a predchádzajúcej práce v Muehlbauer dopĺňajú vlastné aplikácie. Toto osobné portfólio zdieľa profesijný prehľad bez interného kódu a dát zamestnávateľov.</p>
+  <div class="projects" id="projects">
+   <article class="project">
+    <div class="project-title"><h3>Optotune Cockpit a SDK</h3><span class="tag">Optotune Cockpit · C# · WPF</span></div>
+    <div class="project-copy"><p class="project-desc">Migrácia na .NET 10, diagnostika pádov a ďalší vývoj aplikácie pre optické zariadenia a kamery.</p><div class="project-links"><a href="?lang=sk#case-optotune" data-case="case-optotune" data-t="optotuneCaseLink">Modernizácia Optotune Cockpit</a><a href="https://www.optotune.com/software-download/" data-t="productReleasesLink">Vydania Optotune Cockpit a SDK</a></div></div>
+    <details><summary aria-label="Viac o téme: Optotune Cockpit a SDK">+</summary><p>Zodpovedám za vývoj a údržbu Cockpitu v C# a WPF. Pracujem aj na C# knižniciach a integračných testoch, ktoré pomocou skriptov overujú funkcie na pripojených zariadeniach.</p></details>
+   </article>
+   <article class="project">
+    <div class="project-title"><h3>Personalizácia čipov do dokladov</h3><span class="tag">Muehlbauer · C# · C++ · RFID</span></div>
+    <div class="project-copy"><p class="project-desc">C# a C++ softvér pre výrobu preukazov totožnosti.</p></div>
+    <details><summary aria-label="Viac o téme: Personalizácia čipov do dokladov">+</summary><p>Vytvoril som WPF nástroj na testovanie čipových kariet.</p></details>
+   </article>
+   <article class="project">
+    <div class="project-title"><h3>JJ Poems pre Android</h3><span class="tag">Vlastná aplikácia · .NET MAUI · C# · XAML</span></div>
+    <div class="project-copy"><p class="project-desc">Osobný zápisník s obnovou rozpísaného textu.</p><div class="project-links"><a href="https://github.com/Pukac/JJovky" data-t="sourceLink">Zdrojový kód</a><a href="https://github.com/Pukac/JJovky/tree/main/Tests/StorageChecks" data-t="storageChecksLink">Kontroly úložiska</a></div></div>
+    <details><summary aria-label="Viac o téme: JJ Poems pre Android">+</summary><p>Vytvoril som lokálne profily, obnovu rozpísaného textu a prenos zápiskov cez JSON.</p></details>
+   </article>
+   <article class="project">
+    <div class="project-title"><h3>DrinkWater Ritual pre Android</h3><span class="tag">Vlastná aplikácia · .NET for Android · C# · PWA</span></div>
+    <div class="project-copy"><p class="project-desc">Offline evidencia pitného režimu.</p><div class="project-links"><a href="?lang=sk#case-drinkwater" data-case="case-drinkwater" data-t="softwareLink">Prípadová štúdia DrinkWater Ritual</a></div></div>
+    <details><summary aria-label="Viac o téme: DrinkWater Ritual pre Android">+</summary><p>Technické rozhodnutia a kontroly dát nájdete v prípadovej štúdii.</p></details>
+   </article>
+   <article class="project">
+    <div class="project-title"><h3>Riadenie strojov a tlač štítkov</h3><span class="tag">Muehlbauer · C++ · C# WinForms · SQL</span></div>
+    <div class="project-copy"><p class="project-desc">Softvér pre priemyselnú automatizáciu a servisné rozhrania.</p></div>
+    <details><summary aria-label="Viac o téme: Riadenie strojov a tlač štítkov">+</summary><p>Vyvíjal som riadenie strojových procesov v C++ a knižnicu v C# pre tlač štítkov z údajov v databáze.</p></details>
+   </article>
+   <article class="project">
+    <div class="project-title"><h3>Spracovanie meraní z kamier</h3><span class="tag">Kamery · OpenCV · Automatizácia</span></div>
+    <div class="project-copy"><p class="project-desc">Spracovanie snímok a porovnávanie výsledkov meraní.</p></div>
+    <details><summary aria-label="Viac o téme: Spracovanie meraní z kamier">+</summary><p>Pracujem na nástrojoch, ktoré spracujú snímky a zobrazia výsledky v grafoch na porovnanie meraní.</p></details>
+   </article>
+   <article class="project">
+    <div class="project-title"><h3>Nastavenie prostredia pre Python</h3><span class="tag">Python · VS Code · Onboarding</span></div>
+    <div class="project-copy"><p class="project-desc">Návody a skripty na spustenie prvého príkladu.</p></div>
+    <details><summary aria-label="Viac o téme: Nastavenie prostredia pre Python">+</summary><p>Pripravil som postup nastavenia a kontrolu, podľa ktorej kolega zistí, či mu prostredie funguje.</p></details>
+   </article>
+   <article class="project">
+    <div class="project-title"><h3>Návody pre vývoj s AI</h3><span class="tag">Codex · Copilot · Zdieľanie skúseností</span></div>
+    <div class="project-copy"><p class="project-desc">Praktické príklady a návody pre kolegov.</p><div class="project-links"><a href="?lang=sk#case-ai-sites" data-case="case-ai-sites" data-t="aiLink">Prípadová štúdia AI SITES</a></div></div>
+    <details><summary aria-label="Viac o téme: Návody pre vývoj s AI">+</summary><p>Pri vývoji používam AI denne. Pre kolegov pripravujem cvičné úlohy, návody na nastavenie a príklady kontroly výstupu.</p></details>
+   </article>
+  </div>
+  </details>
  </section>
 
- <section id="showcase" class="section showcase" aria-labelledby="showcase-title"><div class="section-top"><div><h2 id="showcase-title" data-html="showcaseTitle">Toto portfólio.<br>Od zadania po detail.</h2><p class="section-caption" data-t="showcaseLabel">AI SITES · vlastná realizácia</p></div><p class="section-intro" data-t="showcaseIntro">Ukážka prezentačného webu, na ktorom si môžete priamo vyskúšať jazykové verzie, interakcie aj kontakt. Vznikol s využitím AI pri návrhu, obsahu a implementácii.</p></div><div class="showcase-body"><div class="showcase-visual" aria-hidden="true"><span class="eyebrow">JÁN JANDA / AI SITES</span><span class="showcase-monogram">jj.</span><div class="showcase-tags"><span>SK / EN</span><span>HTML · CSS · JS</span><span>FULL REMOTE</span></div></div><div class="showcase-story"><div class="story-step"><h3 data-t="showcaseBriefTitle">Zadanie</h3><p data-t="showcaseBrief">Predstaviť dve rovnocenné ponuky: vývoj softvéru a AI automatizácie s webmi. Umožniť záujemcovi rýchlo posúdiť zameranie a začať rozhovor.</p></div><div class="story-step"><h3 data-t="showcaseBuildTitle">Riešenie</h3><p data-t="showcaseBuild">Ľahký statický web v slovenčine a angličtine. Čitateľná typografia, filtrovanie pracovných tém, zdieľateľné poznámky a stručný profil na stiahnutie.</p></div><div class="story-step"><h3 data-t="showcaseVerifyTitle">Overenie</h3><p data-t="showcaseVerify">Regresné kontroly obnovovania jazyka a kontrola používateľských ciest v prehliadači. AI návrhy prechádzajú kontrolou obsahu, funkčnosti a rozloženia.</p></div></div></div><div class="showcase-bottom"><span data-t="showcaseCaption">Osobný projekt · súčasť AI SITES showcase</span><div class="actions"><a href="?lang=en#showcase" id="showcase-language" class="text-link"><span data-t="showcaseTry">Vyskúšať anglickú verziu</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a href="#note-web-next-step" class="text-link"><span data-t="showcaseNote">Prečítať postup návrhu webu</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a></div></div></section>
 
- <aside class="mindset"><div class="mindset-label"><span class="eyebrow" data-t="mindsetLabel">Spôsob, akým premýšľam</span></div><blockquote data-t="mindsetQuote">Rozumieť problému. Vyskúšať riešenie. Dávať tomu zmysel aj pre ostatných.</blockquote></aside>
 
-<section id="collaboration" class="section collaboration" aria-labelledby="process-title"><div class="section-top"><div><h2 id="process-title" data-html="processTitle">Jasné zadanie.<br>Viditeľný výsledok.</h2><p class="section-caption" data-t="processLabel">Spolupráca</p></div><p class="section-intro" data-t="processIntro">Full remote B2B spolupráca môže začať konkrétnou dodávkou alebo zapojením do vášho tímu. Rozsah a spôsob práce si dohodneme podľa zadania.</p></div><ol class="process-grid"><li><span class="eyebrow step-num" aria-hidden="true">01</span><h3 data-t="step1Title">Ujasníme cieľ</h3><p data-t="step1Copy">Prejdeme problém, ukážku vstupov, obmedzenia a kritériá prijatia. Zistíme, čo má byť na konci hotové.</p></li><li><span class="eyebrow step-num" aria-hidden="true">02</span><h3 data-t="step2Title">Ukážeme riešenie</h3><p data-t="step2Copy">Dohodneme postup a kontrolné body. Priebežná ukážka pomôže overiť smer a zachytiť nejasnosti.</p></li><li><span class="eyebrow step-num" aria-hidden="true">03</span><h3 data-t="step3Title">Overíme a odovzdáme</h3><p data-t="step3Copy">Súčasťou dohody bude spôsob overenia, zdrojové súbory a návod na použitie. Ďalší rozvoj nastavíme podľa potreby.</p></li></ol><p class="small-note" data-t="remoteHardware">Pri integráciách zariadení si vopred dohodneme testovacie prostredie a potrebnú súčinnosť pri hardvéri.</p></section>
-
- <section id="notes" class="section" aria-labelledby="notes-title">
-  <div class="section-top"><div><h2 id="notes-title" data-html="notesTitle">Ako pristupujem<br>k vašej úlohe.</h2><p class="section-caption" data-t="notesLabel">Poznámky z praxe</p></div><p class="section-intro" data-t="notesIntro">Štyri krátke pracovné postupy: od výberu automatizácie po dobré zadanie. Konkrétne otázky, ktoré pomáhajú pripraviť spoluprácu.</p></div>
-  <div class="notes-grid" id="notes-grid"><article class="note" id="note-ai-first" aria-labelledby="title-ai-first"><h3 id="title-ai-first">Ktorú úlohu automatizovať ako prvú?</h3><div class="note-meta"><span class="note-category">AI V PRAXI</span><a class="note-permalink" href="?lang=sk#note-ai-first" aria-label="Odkaz na poznámku: Ktorú úlohu automatizovať ako prvú?"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div><p>Začnite opakovaným krokom, jasným výstupom a spôsobom kontroly.</p><details><summary>Prečítať poznámku<span class="sr-only">: Ktorú úlohu automatizovať ako prvú?</span></summary><div class="note-full"><p class="note-lead">Prvú automatizáciu vyberám podľa toho, či vieme pomenovať vstup, očakávaný výstup a situáciu, v ktorej má rozhodnúť človek.</p><p>Najprv si zapíšte jeden pracovný postup tak, ako prebieha dnes. Odkiaľ prichádzajú údaje, kto ich spracuje a čo má byť na konci hotové? Už tento opis pomôže oddeliť problém od konkrétneho AI nástroja.</p><p>Za vhodný začiatok považujem úlohu, ktorá sa opakuje, má obmedzený rozsah a dá sa overiť na malej vzorke. Ak ju vyrieši obyčajné pravidlo alebo skript, AI nemusí byť potrebná.</p><p>Ilustračný príklad so syntetickými údajmi: správy „zmena adresy“, „otázka k faktúre“ a „nejasná požiadavka“ treba zaradiť do pracovných kategórií. Výstupom môže byť návrh kategórie a stručné odôvodnenie. Nejasná správa sa vráti človeku; odpoveď zákazníkovi sa neodošle automaticky.</p><p>Pred spustením si určite aj nesprávny výsledok: pomýlenú kategóriu, chýbajúci údaj alebo duplicitné spracovanie. Overenie má zahŕňať tieto prípady, nielen úspešný priebeh.</p><p>O ďalšom rozšírení rozhodujte podľa nameranej práce človeka, počtu opráv a nákladov na prevádzku. Zmyslom prvého kroku je užitočný a kontrolovateľný pracovný postup.</p></div></details></article><article class="note" id="note-debugging" aria-labelledby="title-debugging"><h3 id="title-debugging">Najprv pozorovanie, potom oprava.</h3><div class="note-meta"><span class="note-category">SOFTVÉROVÝ VÝVOJ</span><a class="note-permalink" href="?lang=sk#note-debugging" aria-label="Odkaz na poznámku: Najprv pozorovanie, potom oprava."><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div><p>Ako zúžiť príčinu chyby medzi aplikáciou a fyzickým zariadením.</p><details><summary>Prečítať poznámku<span class="sr-only">: Najprv pozorovanie, potom oprava.</span></summary><div class="note-full"><p class="note-lead">Pri diagnostike oddeľujem to, čo skutočne pozorujeme, od vysvetlenia, ktoré zatiaľ iba predpokladáme.</p><p>Začal by som krátkym záznamom: čo sa malo stať, čo sa stalo a ktoré kroky vedú k problému. Pridajte verziu aplikácie, spôsob pripojenia a čas výskytu. „Nefunguje kamera“ je príliš široké zadanie; „po opätovnom pripojení aplikácia nezíska snímku“ už určuje konkrétny priebeh.</p><p>Potom rozdeľte cestu na vrstvy: aplikácia, ovládač alebo knižnica, prenos dát a zariadenie. Každý test má odpovedať na jednu otázku. Je zariadenie dostupné? Funguje jednoduchý príklad mimo aplikácie? Mení sa výsledok pri rovnakom vstupe?</p><p>Ilustračný príklad so syntetickými údajmi: diagnostický záznam obsahuje „príkaz odoslaný“, ale chýba „odpoveď prijatá“. To ešte neurčuje chybu zariadenia. Ďalším krokom môže byť overenie komunikácie samostatným nástrojom a porovnanie časovania.</p><p>Meňte jednu vec naraz a zaznamenajte výsledok. Záznamy pred zdieľaním zbavte citlivých údajov. Po oprave zopakujte pôvodný priebeh aj blízky chybový scenár, napríklad odpojenie počas komunikácie.</p><p>Pri práci na diaľku si vopred dohodnite prístup k testovaciemu zariadeniu a človeka pri hardvéri. Vzdialená analýza logov nenahrádza fyzické overenie tam, kde ho problém vyžaduje.</p></div></details></article><article class="note" id="note-remote-brief" aria-labelledby="title-remote-brief"><h3 id="title-remote-brief">Dobré zadanie šetrí prvý týždeň.</h3><div class="note-meta"><span class="note-category">REMOTE SPOLUPRÁCA</span><a class="note-permalink" href="?lang=sk#note-remote-brief" aria-label="Odkaz na poznámku: Dobré zadanie šetrí prvý týždeň."><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div><p>Čo si vyjasniť pred začiatkom remote B2B projektu.</p><details><summary>Prečítať poznámku<span class="sr-only">: Dobré zadanie šetrí prvý týždeň.</span></summary><div class="note-full"><p class="note-lead">Na prvý rozhovor nepotrebujete rozsiahlu špecifikáciu. Potrebujete zrozumiteľný problém, ukážku vstupu a predstavu o hotovom výsledku.</p><p>Pripravil by som päť vecí: komu má riešenie pomôcť, aký krok dnes nefunguje, aké údaje sú k dispozícii, čo musí zostať zachované a podľa čoho prijmete výsledok. Ak niektorú odpoveď ešte nepoznáte, označte ju ako otvorenú otázku.</p><p>Ilustračný príklad so syntetickými údajmi: dva tabuľkové súbory obsahujú evidenciu položiek. Zadaním je porovnať ich podľa identifikátora a vytvoriť zoznam rozdielov. Prvý výstup má zachovať pôvodné súbory, označiť duplicity a vysvetliť neúplné riadky. To je presnejší základ než „potrebujeme automatizáciu dát“.</p><p>Ďalej si dohodnite hranice dodávky. Patrí do nej iba nástroj, alebo aj inštalácia, dokumentácia a zaškolenie? Ktoré systémy musí riešenie podporovať a kto rozhodne pri nejasnosti?</p><p>Pre prácu na diaľku pomáha jeden vlastník zadania, spoločný záznam rozhodnutí a pravidelné ukážky priebežného výsledku. Prístupy a zdieľateľné testovacie dáta pripravte podľa potrieb konkrétnej úlohy.</p><p>Prvým dohodnutým míľnikom môže byť malá funkčná časť s jasným overením. Rozsah, termín a spôsob spolupráce potom stoja na rovnakom pochopení práce.</p></div></details></article><article class="note" id="note-web-next-step" aria-labelledby="title-web-next-step"><h3 id="title-web-next-step">Čo má návštevník urobiť ďalej?</h3><div class="note-meta"><span class="note-category">WEBOVÉ RIEŠENIA</span><a class="note-permalink" href="?lang=sk#note-web-next-step" aria-label="Odkaz na poznámku: Čo má návštevník urobiť ďalej?"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div><p>Web začína úlohou návštevníka a končí zrozumiteľnou cestou ku kontaktu.</p><details><summary>Prečítať poznámku<span class="sr-only">: Čo má návštevník urobiť ďalej?</span></summary><div class="note-full"><p class="note-lead">Pri prezentačnom webe by som najprv pomenoval rozhodnutie návštevníka. Dizajn a obsah majú pomôcť urobiť práve tento krok.</p><p>Úvod má odpovedať na tri otázky: čo ponúkate, pre koho je to užitočné a čo má záujemca urobiť ďalej. Samotný pôsobivý slogan tieto odpovede nemusí obsahovať. Výzvu na kontakt preto podoprite konkrétnou ponukou.</p><p>Ilustračný príklad so syntetickým zadaním: malá firma potrebuje zjednotiť ručné reporty. Návštevník by mal nájsť relevantný typ riešenia, pochopiť očakávaný výstup a vedieť, aké podklady poslať. Úvodný formulár s desiatkami povinných polí by som pre tento prvý krok nenavrhoval.</p><p>Dôveru budujte ukážkou práce. Pri projekte je užitočné vysvetliť problém, vlastnú rolu, výsledok a hranice riešenia. Odkaz na funkčnú ukážku alebo verejný zdroj môže tvrdenie podoprieť; samotný zoznam technológií ho nevysvetlí.</p><p>Kontrola má zahŕňať aj úzky displej, ovládanie klávesnicou, čitateľné texty a zrozumiteľné názvy odkazov. Jazykové verzie musia ponúkať rovnaký ďalší krok.</p><p>Pri vyhodnocovaní by som sledoval, či prichádzajú relevantné dopyty a ktoré otázky sa opakujú. Podľa nich možno spresniť obsah. Počet návštev je užitočný kontext, ale sám nehovorí, či web pomáha dohodnúť spoluprácu.</p></div></details></article></div>
+ <section id="notes" class="section compact-section" aria-labelledby="notes-title">
+  <h2 id="notes-title" data-t="notesTitle">Poznámky z praxe</h2>
+  <details id="notes-more" class="extra-content">
+   <summary data-t="notesMore">Otvoriť poznámky</summary>
+  <div class="notes-grid" id="notes-grid">
+   <article class="note" id="note-debugging" aria-labelledby="title-debugging">
+    <h3 id="title-debugging">Keď kamera po pripojení neposiela snímky</h3>
+    <div class="note-meta"><span class="note-category">SOFTVÉROVÝ VÝVOJ</span><a class="note-permalink" href="?lang=sk#note-debugging" aria-label="Odkaz na poznámku: Keď kamera po pripojení neposiela snímky"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+    <p>Ako postupujem pri chybe medzi aplikáciou a zariadením.</p>
+    <details><summary>Prečítať poznámku<span class="sr-only">: Keď kamera po pripojení neposiela snímky</span></summary>
+     <div class="note-full"><p class="note-lead">Keď kamera po opätovnom pripojení neposiela snímky, najprv si zaznamenám verziu aplikácie a kroky, ktorými viem chybu zopakovať.</p>
+      <p>Potom preverujem aplikáciu, ovládač a spojenie po jednom. Ak sa správanie zmení, viem, ktorý krok to ovplyvnil.</p>
+      <p>Po oprave zopakujem pôvodný scenár a vyskúšam aj odpojenie počas komunikácie. Ak potrebujem zdieľať diagnostický záznam, odstránim z neho citlivé údaje.</p>
+     </div>
+    </details>
+   </article>
+   <article class="note" id="note-ai-first" aria-labelledby="title-ai-first">
+    <h3 id="title-ai-first">Kedy stačí skript a kde pomáha AI</h3>
+    <div class="note-meta"><span class="note-category">AI V PRAXI</span><a class="note-permalink" href="?lang=sk#note-ai-first" aria-label="Odkaz na poznámku: Kedy stačí skript a kde pomáha AI"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+    <p>Výpočet v Pythone a zhrnutie s podporou AI na jednom príklade.</p>
+    <details><summary>Prečítať poznámku<span class="sr-only">: Kedy stačí skript a kde pomáha AI</span></summary>
+     <div class="note-full"><p class="note-lead">Keď potrebujem zistiť, ktoré merania prekročili limit, spočítam to v Pythone. Je to jasné pravidlo a každý výsledok viem dohľadať v tabuľke.</p>
+      <p>AI mi pomáha pripraviť zrozumiteľné zhrnutie pre človeka, ktorý sa potrebuje rýchlo zorientovať. Počet prípadov, hodnoty aj formuláciu záveru potom porovnám so vstupmi.</p>
+      <p>V HTML ukážke je celý postup viditeľný na syntetických meraniach.</p>
+      <a class="text-link" data-demo href="diagnostika-merani.html?lang=sk">Pozrieť HTML ukážku diagnostiky</a>
+     </div>
+    </details>
+   </article>
+  </div>
+  </details>
  </section>
 
- <section id="about" class="section about" aria-labelledby="about-title">
-    <div class="about-heading"><h2 id="about-title" data-html="aboutTitle">Aj mimo<br>klávesnice.</h2><p class="section-caption" data-t="aboutLabel">Človek za prácou</p></div><div class="about-copy"><p data-t="aboutOne">Vyvíjam desktopový softvér, integrácie zariadení a vlastné Android aplikácie. Skúsenosti s optikou, automatizáciou aj personalizáciou čipov prepájam s praktickým používaním AI.</p><p data-t="aboutEducation">Technické vzdelanie zo STU v Trnave dopĺňa študijný pobyt Erasmus+ na TalTech v Tallinne.</p><p data-t="aboutTwo">Vo florbale sa venujem deťom aj klubovému životu Polar Foxes Sereď. Tréning je pre mňa priestor pre pohyb, spoluprácu a postupné zlepšovanie.</p><p data-t="aboutThree">Hory, cestovanie a čas vonku mi prinášajú iný pohľad. V práci aj mimo nej je mi blízke učenie sa cez konkrétne úlohy a spoluprácu.</p><div class="personal-tags"><span>Polar Foxes Sereď</span><span data-t="tagOutdoors">Hory a cestovanie</span><span data-t="tagLearning">Učenie sa v praxi</span></div><a class="text-link profile-button" id="download-profile" href="output/pdf/jan-janda-profile-sk.pdf" download><span data-t="printProfile">Stiahnuť profesijný profil · PDF</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a></div>
+ <section id="about" class="section compact-section" aria-labelledby="about-title">
+  <h2 id="about-title" data-t="aboutTitle">O mne</h2>
+  <p class="compact-copy about-intro" data-t="aboutTwo">Mimo práce ma najčastejšie baví pohyb. Hrám florbal, rád chodím do hôr a jazdím na bicykli. Keď chcem spomaliť, venujem sa joge.</p>
+  <h3 class="club-heading" data-t="clubHeading">Vedenie a trénerstvo</h3>
+  <p class="compact-copy" data-t="clubCopy">V Polar Foxes Sereď trénujem prípravku. Baví ma vymýšľať hry, do ktorých sa zapoja všetky deti. Som aj vo vedení klubu, kde pomáham s jeho chodom a rozvojom. Keď narazíme na problém, hľadáme spolu riešenie.</p>
+  <p class="compact-copy about-ai" data-t="clubAiCopy">Pri príprave tréningu mi AI pomáha s prvým návrhom. Cvičenia potom vyberám a upravujem podľa toho, čo moja skupina zvládne.</p>
+  <ul class="case-links">
+   <li><a href="https://www.polarfoxes.sk/" data-t="clubSiteLink">Klubový web</a></li>
+   <li><a href="https://www.polarfoxes.sk/c/muzi-vitazstvo-nad-nitrou-a-lekcia-od-domaceho-trencina-120" data-t="clubArticleLink">Ukážka klubovej komunikácie</a></li>
+  </ul>
+  <a class="text-link profile-button" id="download-profile" href="output/pdf/jan-janda-profile-sk.pdf" download><span data-t="printProfile">Stiahnuť profesijný profil · PDF</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
  </section>
 
- <section id="contact" class="contact-section" aria-labelledby="contact-title"><div><h2 id="contact-title" data-html="contactTitle">Čo potrebujete<br>posunúť ďalej?</h2><p class="section-caption" data-t="contactLabel">Začnime rozhovorom</p></div><div class="contact-content"><p data-t="contactCopy">Napíšte mi, čo riešite, aký výstup očakávate a aký máte časový rámec. Môžeme prebrať vývoj, automatizáciu, web aj zapojenie do tímu.</p><a href="https://www.linkedin.com/in/j%C3%A1n-janda-0052a4221/" class="primary contact-primary" target="_blank" rel="noopener noreferrer"><span data-t="contactButton">Napísať cez LinkedIn</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg><span class="sr-only" data-t="externalTab">otvorí sa v novej karte</span></a><p class="contact-meta" data-t="contactMeta">Full remote · B2B · rozsah podľa dohody</p></div></section>
+ <section id="contact" class="contact-section" aria-labelledby="contact-title"><div><span id="note-remote-brief"></span><h2 id="contact-title" data-html="contactTitle">Máte zadanie?</h2></div><div class="contact-content"><p data-t="contactCopy">Napíšte mi, čo potrebujete vyriešiť a aký výstup očakávate. Ak máte zdieľateľnú ukážku vstupu, priložte ju.</p><a href="https://www.linkedin.com/in/j%C3%A1n-janda-0052a4221/" class="primary contact-primary" target="_blank" rel="noopener noreferrer"><span data-t="contactButton">Napísať cez LinkedIn</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg><span class="sr-only" data-t="externalTab">otvorí sa v novej karte</span></a><p class="contact-meta" data-t="contactMeta">Full remote · B2B · rozsah podľa dohody</p></div></section>
 </main>
-<footer class="footer"><div><span class="signature">Ján Janda</span><br><span data-t="footerLine">Softvér, AI a webové riešenia.</span></div><div class="footer-right"><span data-t="footerMeta">Full remote · B2B spolupráca</span><a href="#" data-t="backTop">Späť hore ↑</a></div></footer>
+<footer class="footer"><div><span class="signature">Ján Janda</span></div><div class="footer-right"><a href="#" data-t="backTop">Späť hore ↑</a></div></footer>
 </div>
 <dialog id="detail-dialog" aria-labelledby="dialog-title"><div class="dialog-inner"><div class="dialog-top"><span class="eyebrow" id="dialog-category"></span><button class="close" id="dialog-close" type="button" aria-label="Zavrieť"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><h2 class="dialog-title" id="dialog-title"></h2><p class="dialog-lead" id="dialog-lead"></p><div id="dialog-body"></div><div class="dialog-foot" id="dialog-foot"></div></div></dialog>
-<section class="print-profile" id="print-content" aria-label="Profesijný profil Jána Jandu"><h1>Ján Janda</h1><p class="print-meta">Softvérový vývoj · AI automatizácie · webové riešenia | Full remote B2B</p><p>Ponúkam vývoj desktopových a Android aplikácií v C#/.NET, Python nástroje aj AI automatizácie a webové riešenia. Pre tím alebo konkrétne zadanie, formou full remote B2B spolupráce.</p><h2>S čím pomôžem</h2><p>Desktopové a Android aplikácie v C#/.NET, Python nástroje, integrácie a diagnostika.</p><p>AI automatizácie opakovaných úloh, praktické pracovné postupy a prezentačné weby.</p><h2>Technické zázemie</h2><p>V Optotune sa venujem desktopovému softvéru, SDK a optickým zariadeniam. Predchádzajúca práca v Muehlbauer zahŕňala C#/C++ softvér pre automatizačné stroje a personalizáciu čipov pre doklady, elektronické pasy a vodičské preukazy. Vlastné Android projekty JJ Poems a DrinkWater Ritual prepájajú návrh rozhrania, aplikačnú logiku a lokálne dáta.</p><p>Od problému k dodávke: spoločné zadanie, priebežné ukážky, overenie a odovzdanie so zrozumiteľným návodom.</p><p>LinkedIn: linkedin.com/in/ján-janda-0052a4221</p></section>
+<section class="print-profile" id="print-content" aria-label="Profesijný profil Jána Jandu">
+ <h1>Ján Janda</h1>
+ <p class="print-meta">Vývoj softvéru · AI v pracovných postupoch | Full remote B2B</p>
+ <p>Vyvíjam desktopové aplikácie, integrácie zariadení a dátové nástroje v C#/.NET a Pythone. Mám aj vlastné Android a webové projekty. Ponúkam spoluprácu na diaľku formou B2B.</p>
+ <h2>S čím pomôžem</h2>
+ <div class="print-columns print-services">
+  <article><h3>Softvérový vývoj</h3><p>C#/.NET aplikácie a Python nástroje, migrácie .NET, diagnostika a integrácia zariadení cez SDK.</p></article>
+  <article><h3>AI automatizácie a weby</h3><p>AI používam pri implementácii, diagnostike, dokumentácii a vizualizácii dát. Závery overujem voči vstupom.</p></article>
+ </div>
+ <h2>Technické zázemie</h2>
+ <p>V Optotune zodpovedám za vývoj a údržbu Cockpitu v C# a WPF vrátane SDK a inštalátorov. Vyvíjam aj softvér na testovanie a kalibráciu zariadení. V Muehlbauer som vyvíjal softvér v C# a C++ na personalizáciu čipov a overovanie údajov pri výrobe dokladov.</p>
+ <h2>Ukážky práce</h2>
+ <p><a href="https://pukac.github.io/?lang=sk#case-optotune">Optotune Cockpit</a> — Migrácia na .NET 10, diagnostika pádov a ďalší vývoj aplikácie pre optické zariadenia a kamery.</p>
+ <p><a href="https://pukac.github.io/?lang=sk#case-drinkwater">DrinkWater Ritual</a> — Android aplikácia funguje offline a zachová novšie záznamy pri zmene nastavení.</p>
+ <p><a href="https://pukac.github.io/?lang=sk#case-ai-sites">Dvojjazyčné portfólio AI SITES</a> — Dvojjazyčný web vytvorený s využitím AI. Zdroj a testy sú verejné.</p>
+ <p><a href="https://pukac.github.io/diagnostika-merani.html?lang=sk">HTML diagnostika meraní</a> — Ukážka vyhodnotenia odchýlok a kontroly zhrnutia s AI na syntetických dátach.</p>
+ <h2>Technológie</h2>
+ <p>C# / .NET / WPF / C++ / Python / SDK / Android</p>
+ <h2>Polar Foxes Sereď</h2>
+ <p>V Polar Foxes Sereď trénujem prípravku a som členom správnej rady. Pomáham s chodom klubu a pri príprave tréningov používam AI na prvý návrh. <a href="https://www.polarfoxes.sk/">Klubový web</a></p>
+ <p class="print-bottom"><a href="https://www.linkedin.com/in/j%C3%A1n-janda-0052a4221/">LinkedIn · Ján Janda</a> · <a href="https://pukac.github.io/?lang=sk#showcase">Portfólio na pukac.github.io</a></p>
+</section>
 <script>
 // All copy lives here. Internal documents, usage analytics and unverified impact claims are deliberately not embedded.
 const CONTENT = {
   "sk": {
-    "title": "Ján Janda — Softvér, AI a weby | Full remote B2B",
-    "description": "Softvérový vývoj v C#/.NET a Pythone, AI automatizácie a webové riešenia. Ján Janda — full remote B2B spolupráca pre tímy aj konkrétne projekty.",
+    "title": "Ján Janda | C#/.NET, Python a AI v praxi",
+    "description": "Desktopové aplikácie, integrácie zariadení a nástroje na spracovanie dát v C#/.NET a Pythone. AI pri vývoji, diagnostike a dokumentácii. Remote B2B.",
     "skip": "Preskočiť na obsah",
     "navWork": "Práca",
     "navNotes": "Poznámky",
     "navAbout": "O mne",
     "navLabel": "Hlavná navigácia",
     "heroEyebrow": "Full remote · B2B spolupráca",
-    "heroTitle": "Softvér.<br>AI a weby.<br><em>Pre váš projekt.</em>",
-    "heroCopy": "Som <strong>Ján Janda.</strong> Ponúkam softvérový vývoj aj AI automatizácie a webové riešenia. Ako technická posila vášho tímu alebo partner pre konkrétne zadanie.",
-    "seeWork": "Pozrieť moje zameranie",
+    "heroTitle": "Vývoj softvéru<br><em>a praktické využitie AI</em>",
+    "heroCopy": "Vyvíjam desktopové aplikácie, integrácie zariadení a nástroje na spracovanie dát v C#/.NET a Pythone. Vytvoril som aj vlastné Android a webové projekty. AI denne používam pri implementácii, diagnostike, dokumentácii a vizualizácii dát.",
+    "seeWork": "Pozrieť vybrané projekty",
     "moreAbout": "Trochu viac o mne",
     "artCaption": "Každá skúsenosť zanechá stopu.",
     "artSide": "Osobné portfólio / Ján Janda",
     "footCurious": "Stále je čo objavovať.",
     "scroll": "Práca a skúsenosti",
-    "workLabel": "Skúsenosti a zameranie",
-    "workTitle": "Od kódu<br>k reálnemu svetu.",
-    "workIntro": "Od softvéru pre optické zariadenia a personalizáciu čipov po vlastné Android aplikácie a praktické AI. Pri jednotlivých témach nájdete môj konkrétny prínos, technológie a spôsob práce.",
-    "workNote": "Skúsenosti z Optotune a predchádzajúcej práce v Muehlbauer dopĺňajú vlastné aplikácie. Toto osobné portfólio zdieľa profesijný prehľad bez interného kódu a dát zamestnávateľov.",
+    "workTitle": "Pracovné skúsenosti",
     "filters": [
       [
         "all",
@@ -2026,288 +2098,263 @@ const CONTENT = {
       [
         "ai",
         "AI v praxi"
-      ],
-      [
-        "community",
-        "Komunita"
       ]
     ],
     "filterLabel": "Filtrovať témy",
     "results": "zobrazených tém",
-    "mindsetLabel": "Spôsob, akým premýšľam",
-    "mindsetQuote": "Rozumieť problému. Vyskúšať riešenie. Dávať tomu zmysel aj pre ostatných.",
-    "notesLabel": "Poznámky z praxe",
-    "notesTitle": "Ako pristupujem<br>k vašej úlohe.",
-    "notesIntro": "Štyri krátke pracovné postupy: od výberu automatizácie po dobré zadanie. Konkrétne otázky, ktoré pomáhajú pripraviť spoluprácu.",
+    "notesTitle": "Poznámky z praxe",
     "readNote": "Prečítať poznámku",
-    "aboutLabel": "Človek za prácou",
-    "aboutTitle": "Aj mimo<br>klávesnice.",
-    "aboutOne": "Vyvíjam desktopový softvér, integrácie zariadení a vlastné Android aplikácie. Skúsenosti s optikou, automatizáciou aj personalizáciou čipov prepájam s praktickým používaním AI.",
-    "aboutTwo": "Vo florbale sa venujem deťom aj klubovému životu Polar Foxes Sereď. Tréning je pre mňa priestor pre pohyb, spoluprácu a postupné zlepšovanie.",
-    "aboutThree": "Hory, cestovanie a čas vonku mi prinášajú iný pohľad. V práci aj mimo nej je mi blízke učenie sa cez konkrétne úlohy a spoluprácu.",
-    "tagOutdoors": "Hory a cestovanie",
-    "tagLearning": "Učenie sa v praxi",
+    "aboutTitle": "O mne",
+    "aboutTwo": "Mimo práce ma najčastejšie baví pohyb. Hrám florbal, rád chodím do hôr a jazdím na bicykli. Keď chcem spomaliť, venujem sa joge.",
     "landscapeCaption": "AJ MIMO OBRAZOVKY.",
     "printProfile": "Stiahnuť profesijný profil · PDF",
-    "footerLine": "Softvér, AI a webové riešenia.",
     "backTop": "Späť hore ↑",
     "close": "Zavrieť",
     "detail": "Viac o téme",
     "focus": "Moje zameranie",
     "approach": "Ako o tom premýšľam",
     "tools": "Nástroje a technológie",
-    "projectFoot": "Osobná pracovná skúsenosť · technické zameranie a spôsob práce.",
     "printSubtitle": "Softvérový vývoj | AI automatizácie a weby | Full remote B2B",
-    "printIntro": "Ponúkam vývoj desktopových a Android aplikácií v C#/.NET, Python nástroje aj AI automatizácie a webové riešenia. Pre tím alebo konkrétne zadanie, formou full remote B2B spolupráce.",
+    "printIntro": "Vyvíjam desktopové aplikácie, integrácie zariadení a dátové nástroje v C#/.NET a Pythone. Mám aj vlastné Android a webové projekty. Ponúkam spoluprácu na diaľku formou B2B.",
     "printWork": "Vybrané oblasti práce",
     "printSkills": "Technológie",
     "printPersonal": "Mimo práce",
-    "contactCta": "Preberme spoluprácu",
-    "contactHint": "Spojme sa cez LinkedIn",
+    "contactCta": "Kontakt cez LinkedIn",
     "navContact": "Spolupráca",
-    "offersLabel": "Dva smery. Jeden partner.",
     "softwareTitle": "Softvérový vývoj",
-    "softwareCopy": "Desktopové a Android aplikácie, Python nástroje a integrácie. Od vývoja po diagnostiku a zrozumiteľné odovzdanie.",
-    "softwareTags": "C# / .NET / Python / Android",
-    "softwareLink": "Softvérové zameranie",
-    "aiTitle": "AI automatizácie a weby",
-    "aiCopy": "Automatizácia opakovaných úloh, praktické využitie AI a webové riešenia. Od zadania k použiteľnému výstupu.",
-    "aiTags": "Automatizácie / AI / Weby",
-    "aiLink": "AI v praxi",
-    "heroEvidenceLabel": "Z praxe",
-    "heroEvidence": "Softvér pre optické zariadenia v Optotune.",
-    "heroApproach": "Porozumieť. Navrhnúť. Overiť.",
+    "softwareCopy": "Desktop, Android a web. Pri technickom softvéri sa venujem aj migráciám .NET, SDK a integrácii zariadení.",
+    "softwareLink": "Prípadová štúdia DrinkWater Ritual",
+    "aiTitle": "AI v pracovných postupoch",
+    "aiCopy": "AI používam pri vývoji, príprave návodov a vyhodnocovaní meraní. Pri diagnostických nástrojoch overujem závery voči vstupným údajom.",
+    "aiLink": "Prípadová štúdia AI SITES",
     "externalTab": "otvorí sa v novej karte",
     "printContact": "Kontakt na LinkedIn: ",
     "projects": [
       {
         "id": "cockpit",
         "cat": "engineering",
-        "title": "Softvér pre svet optiky",
+        "title": "Optotune Cockpit a SDK",
         "tags": "Optotune Cockpit · C# · WPF",
-        "desc": "Desktopové aplikácie na mieste, kde sa kód stretáva so zariadením.",
-        "focus": "Pracujem s desktopovým softvérom Optotune Cockpit a jeho ekosystémom. Moje témy zahŕňajú WPF, komunikáciu so zariadeniami, závislosti, inštalátory a modernizáciu .NET.",
-        "approach": "Pri zmene ma zaujíma celý pracovný postup: ako sa aplikácia zostaví, ako sa nainštaluje a čo zažije človek, ktorý ju používa. Modernizácia zahŕňa aj kompatibilitu a overenie s reálnym hardvérom.",
-        "tools": "C# / .NET / WPF / MVVM / WixSharp / GitLab CI"
+        "desc": "Migrácia na .NET 10, diagnostika pádov a ďalší vývoj aplikácie pre optické zariadenia a kamery.",
+        "focus": "Zodpovedám za vývoj a údržbu Cockpitu v C# a WPF. Pracujem aj na C# knižniciach a integračných testoch, ktoré pomocou skriptov overujú funkcie na pripojených zariadeniach.",
+        "tools": "C# / .NET / WPF / SDK / Python",
+        "links": [
+          {
+            "case": "case-optotune",
+            "label": "optotuneCaseLink"
+          },
+          {
+            "href": "https://www.optotune.com/software-download/",
+            "label": "productReleasesLink"
+          }
+        ]
       },
       {
         "id": "smartcards",
         "cat": "engineering",
-        "title": "Softvér pre čipy a identifikačné doklady",
+        "title": "Personalizácia čipov do dokladov",
         "tags": "Muehlbauer · C# · C++ · RFID",
-        "desc": "Predchádzajúca skúsenosť s kódovaním a personalizáciou čipov pre doklady, elektronické pasy a vodičské preukazy.",
-        "focus": "V Muehlbauer som vyvíjal C#/C++ knižnice a nástroje na inicializáciu a personalizáciu čipov pre identifikačné doklady, elektronické pasy, vodičské preukazy a ďalšie smart karty. Riešenia prepájali personalizačné stroje, čítačky a požiadavky konkrétneho projektu.",
-        "approach": "Vytvoril som aj WPF aplikáciu pre stolové čítačky s rozhraním PC/SC, spúšťaním APDU príkazov, konfiguráciou XML a záznamom komunikácie. Súčasťou skúseností je Android nástroj v Xamarin.Android na čítanie, zápis a formátovanie ISO15693 čipov cez NFC.",
-        "tools": "C# / C++ / WPF / PC/SC / APDU / RFID / NFC / Xamarin.Android",
+        "desc": "C# a C++ softvér pre výrobu preukazov totožnosti.",
+        "focus": "Vytvoril som WPF nástroj na testovanie čipových kariet.",
+        "tools": "C# / C++ / WPF",
         "foot": "Predchádzajúca pracovná skúsenosť · Muehlbauer"
       },
       {
         "id": "jjpoems",
         "cat": "mobile",
-        "title": "JJ Poems — vlastný zápisník pre Android",
+        "title": "JJ Poems pre Android",
         "tags": "Vlastná aplikácia · .NET MAUI · C# · XAML",
-        "desc": "Osobné texty, myšlienky a poézia v aplikácii s lokálnymi profilmi, kalendárom a zálohovaním.",
-        "focus": "Moja vlastná Android aplikácia na zachytávanie myšlienok, zápiskov a poézie. Implementoval som rýchly zápis, obnovu rozpracovaných textov, lokálne profily, mesačný kalendár a JSON export/import.",
-        "approach": "Projekt prepája návrh obrazoviek v XAML, aplikačnú logiku v C# a lokálne ukladanie dát. Používa .NET MAUI a rozdelenie MVVM, ktoré oddeľuje obrazovky od ich správania. Farebné témy a systémové zdieľanie exportu dopĺňajú každodenné používanie.",
-        "tools": ".NET MAUI / C# / XAML / Android / MVVM / JSON",
-        "foot": "Vlastný projekt · Android aplikácia"
+        "desc": "Osobný zápisník s obnovou rozpísaného textu.",
+        "focus": "Vytvoril som lokálne profily, obnovu rozpísaného textu a prenos zápiskov cez JSON.",
+        "tools": ".NET MAUI / C# / XAML",
+        "foot": "Vlastný projekt · Android aplikácia",
+        "links": [
+          {
+            "href": "https://github.com/Pukac/JJovky",
+            "label": "sourceLink"
+          },
+          {
+            "href": "https://github.com/Pukac/JJovky/tree/main/Tests/StorageChecks",
+            "label": "storageChecksLink"
+          }
+        ]
       },
       {
         "id": "drinkwater",
         "cat": "mobile",
-        "title": "DrinkWater Ritual — vlastná Android aplikácia",
+        "title": "DrinkWater Ritual pre Android",
         "tags": "Vlastná aplikácia · .NET for Android · C# · PWA",
-        "desc": "Zaznamenávanie pitného režimu s dennými cieľmi, históriou, pripomienkami a exportom dát.",
-        "focus": "Vlastná aplikácia na zapisovanie pitného režimu, vytvorená v C# a .NET for Android. Obsahuje rýchly zápis, denné ciele, históriu a štatistiky, systémové aj vlastné pripomienky a lokálne ukladanie s CSV exportom a JSON zálohou.",
-        "approach": "Projekt má aj samostatnú webovú/PWA verziu v HTML, CSS a JavaScripte. Android aplikácia a PWA majú oddelené dáta a možnosti. Pri návrhu sa sústreďujem na zrozumiteľný denný prehľad, správu pripomienok a prenositeľný export používateľských záznamov.",
-        "tools": "C# / .NET for Android / Android reminders / JSON / CSV / HTML / CSS / JavaScript / PWA",
-        "foot": "Vlastný projekt · Android aplikácia a samostatný webový/PWA variant"
+        "desc": "Offline evidencia pitného režimu.",
+        "focus": "Technické rozhodnutia a kontroly dát nájdete v prípadovej štúdii.",
+        "tools": ".NET for Android / C#",
+        "foot": "Vlastný projekt · Android aplikácia a samostatný webový/PWA variant",
+        "links": [
+          {
+            "case": "case-drinkwater",
+            "label": "softwareLink"
+          }
+        ]
       },
       {
         "id": "automation",
         "cat": "engineering",
-        "title": "Automatizačné stroje, čítačky a tlačiarne",
+        "title": "Riadenie strojov a tlač štítkov",
         "tags": "Muehlbauer · C++ · C# WinForms · SQL",
-        "desc": "Riadenie strojových procesov a integrácie zariadení od servisného rozhrania po tlač štítkov.",
-        "focus": "Moja predchádzajúca práca zahŕňala procesné riadenie automatizačných strojov v C++, komunikáciu s Beckhoff PLC cez TCP/IP a servisné rozhrania v C# WinForms. Pracoval som s konfiguráciou strojov a stavovými diagramami procesných modulov.",
-        "approach": "Konkrétnym príkladom je C# knižnica pre tlač štítkov na Zebra ZT230 cez USB, s dátami zo SQL a konfiguráciou v ZPL II. Ďalšou integráciou bola UHF čítačka cez sériový port vrátane zostavenia príkazov, výpočtu CRC a testovania komunikácie.",
-        "tools": "C++ / C# / WinForms / TCP/IP / Beckhoff PLC / SQL / ZPL II / USB / COM",
+        "desc": "Softvér pre priemyselnú automatizáciu a servisné rozhrania.",
+        "focus": "Vyvíjal som riadenie strojových procesov v C++ a knižnicu v C# pre tlač štítkov z údajov v databáze.",
+        "tools": "C++ / C# / WinForms / SQL",
         "foot": "Predchádzajúca pracovná skúsenosť · Muehlbauer"
-      },
-      {
-        "id": "sdk",
-        "cat": "engineering",
-        "title": "Zariadenie, ktoré si rozumie s kódom",
-        "tags": "SDK · Python · C#",
-        "desc": "Ovládanie optických komponentov, integrácie a hľadanie príčin výpadkov.",
-        "focus": "Venujem sa SDK a integračným úlohám pre riadiace dosky ICC a MRE. Prepájam aplikačný kód s komunikáciou a správaním fyzického zariadenia.",
-        "approach": "Dôležité sú čitateľné rozhrania, zrozumiteľné príklady a diagnostika. Pri chybe sa snažím oddeliť správanie aplikácie, ovládača, komunikácie a samotného zariadenia.",
-        "tools": "Python / C# / C++ interop / Serial / Ethernet"
       },
       {
         "id": "vision",
         "cat": "engineering",
-        "title": "Od snímky k meraniu",
+        "title": "Spracovanie meraní z kamier",
         "tags": "Kamery · OpenCV · Automatizácia",
-        "desc": "Integrácia kamier, spracovanie obrazu a zrozumiteľné meracie dáta.",
-        "focus": "Pracujem s kamerami a meracími nástrojmi, od zachytenia obrazu po jeho spracovanie a vyhodnotenie. Súčasťou práce sú aj grafy a porovnávanie meraní.",
-        "approach": "Kamera, časovanie a spracovanie dát musia fungovať spolu. Zaujíma ma opakovateľný postup a výsledok, ktorému rozumie vývojár aj kolega pri meraní.",
-        "tools": "Python / OpenCV / Basler Pylon / PyQt / C#"
+        "desc": "Spracovanie snímok a porovnávanie výsledkov meraní.",
+        "focus": "Pracujem na nástrojoch, ktoré spracujú snímky a zobrazia výsledky v grafoch na porovnanie meraní.",
+        "tools": "Python / OpenCV"
       },
       {
         "id": "python",
         "cat": "engineering",
-        "title": "Jednoduchší prvý štart",
+        "title": "Nastavenie prostredia pre Python",
         "tags": "Python · VS Code · Onboarding",
-        "desc": "Príprava prostredia a pracovných postupov, v ktorých sa dá vyznať.",
-        "focus": "Pripravujem návody a pomocné skripty pre nastavenie Pythonu, projektového prostredia a vývojových nástrojov. Cieľom je, aby nový používateľ vedel spustiť prvý príklad a overiť si nastavenie.",
-        "approach": "Postup má viesť ku konkrétnej akcii a jasnému overeniu. Pripravované materiály priebežne upravujem podľa otázok a problémov, ktoré sa objavia pri prvom použití.",
-        "tools": "Python / venv / pip / VS Code / Git / Batch"
+        "desc": "Návody a skripty na spustenie prvého príkladu.",
+        "focus": "Pripravil som postup nastavenia a kontrolu, podľa ktorej kolega zistí, či mu prostredie funguje.",
+        "tools": "Python / venv / VS Code"
       },
       {
         "id": "ai",
         "cat": "ai",
-        "title": "AI, s ktorým sa dá začať",
+        "title": "Návody pre vývoj s AI",
         "tags": "Codex · Copilot · Zdieľanie skúseností",
-        "desc": "Praktické príklady a návody pre kolegov, ktorí s AI ešte len začínajú.",
-        "focus": "Pripravujem podklady pre praktické používanie Codexu a Copilotu: prvé úlohy, nastavenie nástrojov a zrozumiteľné pracovné postupy. Venujem sa aj pravidlám zodpovedného používania AI.",
-        "approach": "Dobrý prvý krok je malá, konkrétna úloha, ktorej výsledok viem skontrolovať. Pri AI ma zaujíma aj to, ako kolegovi vysvetliť jeho možnosti a hranice bez zbytočnej zložitosti.",
-        "tools": "Codex / Microsoft Copilot / VS Code / Dokumentácia"
-      },
-      {
-        "id": "floorball",
-        "cat": "community",
-        "title": "Priestor rásť aj na ihrisku",
-        "tags": "Polar Foxes Sereď · Florbal",
-        "desc": "Tréningy detí, tímová spolupráca a každodenný život klubu.",
-        "focus": "V Polar Foxes Sereď sa venujem florbalovému trénerstvu a klubovým aktivitám. Pripravujem tréningy, rozvíjam individuálne zručnosti a pomáham s komunikáciou a obsahom pre klub.",
-        "approach": "Pri deťoch hľadám rovnováhu medzi hrou, pohybom a učením. Dôležitá je zrozumiteľná úloha, zapojenie každého a zodpovednosť voči tímu.",
-        "tools": "Tréningové plány / Hry / Tímová komunikácia / Klubový obsah"
+        "desc": "Praktické príklady a návody pre kolegov.",
+        "focus": "Pri vývoji používam AI denne. Pre kolegov pripravujem cvičné úlohy, návody na nastavenie a príklady kontroly výstupu.",
+        "tools": "Codex / Copilot",
+        "links": [
+          {
+            "case": "case-ai-sites",
+            "label": "aiLink"
+          }
+        ]
       }
     ],
     "notes": [
       {
-        "id": "ai-first",
-        "cat": "AI V PRAXI",
-        "title": "Ktorú úlohu automatizovať ako prvú?",
-        "desc": "Začnite opakovaným krokom, jasným výstupom a spôsobom kontroly.",
-        "lead": "Prvú automatizáciu vyberám podľa toho, či vieme pomenovať vstup, očakávaný výstup a situáciu, v ktorej má rozhodnúť človek.",
-        "paragraphs": [
-          "Najprv si zapíšte jeden pracovný postup tak, ako prebieha dnes. Odkiaľ prichádzajú údaje, kto ich spracuje a čo má byť na konci hotové? Už tento opis pomôže oddeliť problém od konkrétneho AI nástroja.",
-          "Za vhodný začiatok považujem úlohu, ktorá sa opakuje, má obmedzený rozsah a dá sa overiť na malej vzorke. Ak ju vyrieši obyčajné pravidlo alebo skript, AI nemusí byť potrebná.",
-          "Ilustračný príklad so syntetickými údajmi: správy „zmena adresy“, „otázka k faktúre“ a „nejasná požiadavka“ treba zaradiť do pracovných kategórií. Výstupom môže byť návrh kategórie a stručné odôvodnenie. Nejasná správa sa vráti človeku; odpoveď zákazníkovi sa neodošle automaticky.",
-          "Pred spustením si určite aj nesprávny výsledok: pomýlenú kategóriu, chýbajúci údaj alebo duplicitné spracovanie. Overenie má zahŕňať tieto prípady, nielen úspešný priebeh.",
-          "O ďalšom rozšírení rozhodujte podľa nameranej práce človeka, počtu opráv a nákladov na prevádzku. Zmyslom prvého kroku je užitočný a kontrolovateľný pracovný postup."
-        ]
-      },
-      {
         "id": "debugging",
         "cat": "SOFTVÉROVÝ VÝVOJ",
-        "title": "Najprv pozorovanie, potom oprava.",
-        "desc": "Ako zúžiť príčinu chyby medzi aplikáciou a fyzickým zariadením.",
-        "lead": "Pri diagnostike oddeľujem to, čo skutočne pozorujeme, od vysvetlenia, ktoré zatiaľ iba predpokladáme.",
+        "title": "Keď kamera po pripojení neposiela snímky",
+        "desc": "Ako postupujem pri chybe medzi aplikáciou a zariadením.",
+        "lead": "Keď kamera po opätovnom pripojení neposiela snímky, najprv si zaznamenám verziu aplikácie a kroky, ktorými viem chybu zopakovať.",
         "paragraphs": [
-          "Začal by som krátkym záznamom: čo sa malo stať, čo sa stalo a ktoré kroky vedú k problému. Pridajte verziu aplikácie, spôsob pripojenia a čas výskytu. „Nefunguje kamera“ je príliš široké zadanie; „po opätovnom pripojení aplikácia nezíska snímku“ už určuje konkrétny priebeh.",
-          "Potom rozdeľte cestu na vrstvy: aplikácia, ovládač alebo knižnica, prenos dát a zariadenie. Každý test má odpovedať na jednu otázku. Je zariadenie dostupné? Funguje jednoduchý príklad mimo aplikácie? Mení sa výsledok pri rovnakom vstupe?",
-          "Ilustračný príklad so syntetickými údajmi: diagnostický záznam obsahuje „príkaz odoslaný“, ale chýba „odpoveď prijatá“. To ešte neurčuje chybu zariadenia. Ďalším krokom môže byť overenie komunikácie samostatným nástrojom a porovnanie časovania.",
-          "Meňte jednu vec naraz a zaznamenajte výsledok. Záznamy pred zdieľaním zbavte citlivých údajov. Po oprave zopakujte pôvodný priebeh aj blízky chybový scenár, napríklad odpojenie počas komunikácie.",
-          "Pri práci na diaľku si vopred dohodnite prístup k testovaciemu zariadeniu a človeka pri hardvéri. Vzdialená analýza logov nenahrádza fyzické overenie tam, kde ho problém vyžaduje."
+          "Potom preverujem aplikáciu, ovládač a spojenie po jednom. Ak sa správanie zmení, viem, ktorý krok to ovplyvnil.",
+          "Po oprave zopakujem pôvodný scenár a vyskúšam aj odpojenie počas komunikácie. Ak potrebujem zdieľať diagnostický záznam, odstránim z neho citlivé údaje."
         ]
       },
       {
-        "id": "remote-brief",
-        "cat": "REMOTE SPOLUPRÁCA",
-        "title": "Dobré zadanie šetrí prvý týždeň.",
-        "desc": "Čo si vyjasniť pred začiatkom remote B2B projektu.",
-        "lead": "Na prvý rozhovor nepotrebujete rozsiahlu špecifikáciu. Potrebujete zrozumiteľný problém, ukážku vstupu a predstavu o hotovom výsledku.",
+        "id": "ai-first",
+        "cat": "AI V PRAXI",
+        "title": "Kedy stačí skript a kde pomáha AI",
+        "desc": "Výpočet v Pythone a zhrnutie s podporou AI na jednom príklade.",
+        "lead": "Keď potrebujem zistiť, ktoré merania prekročili limit, spočítam to v Pythone. Je to jasné pravidlo a každý výsledok viem dohľadať v tabuľke.",
         "paragraphs": [
-          "Pripravil by som päť vecí: komu má riešenie pomôcť, aký krok dnes nefunguje, aké údaje sú k dispozícii, čo musí zostať zachované a podľa čoho prijmete výsledok. Ak niektorú odpoveď ešte nepoznáte, označte ju ako otvorenú otázku.",
-          "Ilustračný príklad so syntetickými údajmi: dva tabuľkové súbory obsahujú evidenciu položiek. Zadaním je porovnať ich podľa identifikátora a vytvoriť zoznam rozdielov. Prvý výstup má zachovať pôvodné súbory, označiť duplicity a vysvetliť neúplné riadky. To je presnejší základ než „potrebujeme automatizáciu dát“.",
-          "Ďalej si dohodnite hranice dodávky. Patrí do nej iba nástroj, alebo aj inštalácia, dokumentácia a zaškolenie? Ktoré systémy musí riešenie podporovať a kto rozhodne pri nejasnosti?",
-          "Pre prácu na diaľku pomáha jeden vlastník zadania, spoločný záznam rozhodnutí a pravidelné ukážky priebežného výsledku. Prístupy a zdieľateľné testovacie dáta pripravte podľa potrieb konkrétnej úlohy.",
-          "Prvým dohodnutým míľnikom môže byť malá funkčná časť s jasným overením. Rozsah, termín a spôsob spolupráce potom stoja na rovnakom pochopení práce."
-        ]
-      },
-      {
-        "id": "web-next-step",
-        "cat": "WEBOVÉ RIEŠENIA",
-        "title": "Čo má návštevník urobiť ďalej?",
-        "desc": "Web začína úlohou návštevníka a končí zrozumiteľnou cestou ku kontaktu.",
-        "lead": "Pri prezentačnom webe by som najprv pomenoval rozhodnutie návštevníka. Dizajn a obsah majú pomôcť urobiť práve tento krok.",
-        "paragraphs": [
-          "Úvod má odpovedať na tri otázky: čo ponúkate, pre koho je to užitočné a čo má záujemca urobiť ďalej. Samotný pôsobivý slogan tieto odpovede nemusí obsahovať. Výzvu na kontakt preto podoprite konkrétnou ponukou.",
-          "Ilustračný príklad so syntetickým zadaním: malá firma potrebuje zjednotiť ručné reporty. Návštevník by mal nájsť relevantný typ riešenia, pochopiť očakávaný výstup a vedieť, aké podklady poslať. Úvodný formulár s desiatkami povinných polí by som pre tento prvý krok nenavrhoval.",
-          "Dôveru budujte ukážkou práce. Pri projekte je užitočné vysvetliť problém, vlastnú rolu, výsledok a hranice riešenia. Odkaz na funkčnú ukážku alebo verejný zdroj môže tvrdenie podoprieť; samotný zoznam technológií ho nevysvetlí.",
-          "Kontrola má zahŕňať aj úzky displej, ovládanie klávesnicou, čitateľné texty a zrozumiteľné názvy odkazov. Jazykové verzie musia ponúkať rovnaký ďalší krok.",
-          "Pri vyhodnocovaní by som sledoval, či prichádzajú relevantné dopyty a ktoré otázky sa opakujú. Podľa nich možno spresniť obsah. Počet návštev je užitočný kontext, ale sám nehovorí, či web pomáha dohodnúť spoluprácu."
-        ]
+          "AI mi pomáha pripraviť zrozumiteľné zhrnutie pre človeka, ktorý sa potrebuje rýchlo zorientovať. Počet prípadov, hodnoty aj formuláciu záveru potom porovnám so vstupmi.",
+          "V HTML ukážke je celý postup viditeľný na syntetických meraniach."
+        ],
+        "demo": true
       }
     ],
     "noteType": "Pracovný postup",
     "noteLink": "Odkaz na poznámku",
     "printAction": "Vytlačiť profil",
-    "showcaseLabel": "AI SITES · vlastná realizácia",
-    "showcaseTitle": "Toto portfólio.<br>Od zadania po detail.",
-    "showcaseIntro": "Ukážka prezentačného webu, na ktorom si môžete priamo vyskúšať jazykové verzie, interakcie aj kontakt. Vznikol s využitím AI pri návrhu, obsahu a implementácii.",
-    "showcaseBriefTitle": "Zadanie",
-    "showcaseBrief": "Predstaviť dve rovnocenné ponuky: vývoj softvéru a AI automatizácie s webmi. Umožniť záujemcovi rýchlo posúdiť zameranie a začať rozhovor.",
-    "showcaseBuildTitle": "Riešenie",
-    "showcaseBuild": "Ľahký statický web v slovenčine a angličtine. Čitateľná typografia, filtrovanie pracovných tém, zdieľateľné poznámky a stručný profil na stiahnutie.",
-    "showcaseVerifyTitle": "Overenie",
-    "showcaseVerify": "Regresné kontroly obnovovania jazyka a kontrola používateľských ciest v prehliadači. AI návrhy prechádzajú kontrolou obsahu, funkčnosti a rozloženia.",
-    "showcaseTry": "Vyskúšať anglickú verziu",
-    "showcaseNote": "Prečítať postup návrhu webu",
-    "showcaseCaption": "Osobný projekt · súčasť AI SITES showcase",
-    "processLabel": "Spolupráca",
-    "processTitle": "Jasné zadanie.<br>Viditeľný výsledok.",
-    "processIntro": "Full remote B2B spolupráca môže začať konkrétnou dodávkou alebo zapojením do vášho tímu. Rozsah a spôsob práce si dohodneme podľa zadania.",
-    "step1Title": "Ujasníme cieľ",
-    "step1Copy": "Prejdeme problém, ukážku vstupov, obmedzenia a kritériá prijatia. Zistíme, čo má byť na konci hotové.",
-    "step2Title": "Ukážeme riešenie",
-    "step2Copy": "Dohodneme postup a kontrolné body. Priebežná ukážka pomôže overiť smer a zachytiť nejasnosti.",
-    "step3Title": "Overíme a odovzdáme",
-    "step3Copy": "Súčasťou dohody bude spôsob overenia, zdrojové súbory a návod na použitie. Ďalší rozvoj nastavíme podľa potreby.",
-    "remoteHardware": "Pri integráciách zariadení si vopred dohodneme testovacie prostredie a potrebnú súčinnosť pri hardvéri.",
-    "contactLabel": "Začnime rozhovorom",
-    "contactTitle": "Čo potrebujete<br>posunúť ďalej?",
-    "contactCopy": "Napíšte mi, čo riešite, aký výstup očakávate a aký máte časový rámec. Môžeme prebrať vývoj, automatizáciu, web aj zapojenie do tímu.",
+    "showcaseLabel": "Vlastný web na GitHub Pages",
+    "showcaseTitle": "Portfólio AI SITES",
+    "showcaseBrief": "Ukázať dva smery spolupráce a sprístupniť projekty v oboch jazykoch.",
+    "showcaseBuild": "Vybral som projekty a určil štruktúru webu. AI som použil pri písaní textu, návrhu rozloženia a implementácii.",
+    "showcaseVerify": "Overil som prepínanie jazykov, odkazy, ovládanie klávesnicou a rozloženie na mobile.",
+    "showcaseTry": "Vyskúšať anglickú verziu webu",
+    "contactTitle": "Máte zadanie?",
+    "contactCopy": "Napíšte mi, čo potrebujete vyriešiť a aký výstup očakávate. Ak máte zdieľateľnú ukážku vstupu, priložte ju.",
     "contactButton": "Napísať cez LinkedIn",
     "contactMeta": "Full remote · B2B · rozsah podľa dohody",
     "profileTitle": "Profesijný profil",
     "profileServices": "S čím pomôžem",
     "profileExperience": "Technické zázemie",
-    "profileExperienceCopy": "V Optotune sa venujem desktopovému softvéru, SDK a optickým zariadeniam. Predchádzajúca práca v Muehlbauer zahŕňala C#/C++ softvér pre automatizačné stroje a personalizáciu čipov pre doklady, elektronické pasy a vodičské preukazy. Vlastné Android projekty JJ Poems a DrinkWater Ritual prepájajú návrh rozhrania, aplikačnú logiku a lokálne dáta.",
-    "profileOfferSoftware": "Desktopové a Android aplikácie v C#/.NET, Python nástroje, integrácie a diagnostika.",
-    "profileOfferAi": "AI automatizácie opakovaných úloh, praktické pracovné postupy a prezentačné weby.",
-    "profileMethod": "Od problému k dodávke: spoločné zadanie, priebežné ukážky, overenie a odovzdanie so zrozumiteľným návodom.",
-    "profilePersonal": "Mimo vývoja sa venujem florbalovému trénerstvu detí a klubovým aktivitám Polar Foxes Sereď.",
-    "profileFooter": "Softvérový vývoj · AI automatizácie · webové riešenia",
+    "profileExperienceCopy": "V Optotune zodpovedám za vývoj a údržbu Cockpitu v C# a WPF vrátane SDK a inštalátorov. Vyvíjam aj softvér na testovanie a kalibráciu zariadení. V Muehlbauer som vyvíjal softvér v C# a C++ na personalizáciu čipov a overovanie údajov pri výrobe dokladov.",
+    "profileOfferSoftware": "C#/.NET aplikácie a Python nástroje, migrácie .NET, diagnostika a integrácia zariadení cez SDK.",
+    "profileOfferAi": "AI používam pri implementácii, diagnostike, dokumentácii a vizualizácii dát. Závery overujem voči vstupom.",
+    "profilePersonal": "V Polar Foxes Sereď trénujem prípravku a som členom správnej rady. Pomáham s chodom klubu a pri príprave tréningov používam AI na prvý návrh.",
+    "profileFooter": "Vývoj softvéru · AI v pracovných postupoch",
     "profileAria": "Profesijný profil Jána Jandu",
-    "footerMeta": "Full remote · B2B spolupráca",
-    "profileStack": "C# / C++ / .NET / WPF / .NET MAUI / Android / Python / SDK / RFID / PC/SC",
-    "aboutEducation": "Technické vzdelanie zo STU v Trnave dopĺňa študijný pobyt Erasmus+ na TalTech v Tallinne."
+    "profileStack": "C# / .NET / WPF / C++ / Python / SDK / Android",
+    "aboutEducation": "Technické vzdelanie zo STU v Trnave dopĺňa študijný pobyt Erasmus+ na TalTech v Tallinne.",
+    "casesTitle": "Vybrané projekty",
+    "caseBriefTitle": "Zadanie",
+    "caseRoleTitle": "Moje riešenie",
+    "caseResultTitle": "Výsledok a overenie",
+    "drinkCaseType": "Android aplikácia a samostatný webový prototyp",
+    "drinkCaseTitle": "DrinkWater Ritual",
+    "drinkCaseBrief": "Zaznamenávať pitný režim a nastaviť pripomienky aj bez pripojenia.",
+    "drinkCaseRole": "Vytvoril som Android aplikáciu v C#. Pred každou zmenou úložisko načíta aktuálne údaje, aby úprava pripomienok zachovala nové záznamy.",
+    "drinkCaseResult": "Android verzia podporuje export CSV a obnovu zo zálohy JSON. Kontroly dát pokrývajú súbežné zápisy, poškodené údaje a obnovu.",
+    "drinkDocsLink": "Architektúra DrinkWater",
+    "drinkChecksLink": "Kontroly dát DrinkWater",
+    "portfolioSourceLink": "Zdroj portfólia",
+    "portfolioChecksLink": "Testy portfólia",
+    "sourceLink": "Zdrojový kód",
+    "productReleasesLink": "Vydania Optotune Cockpit a SDK",
+    "profileCases": "Ukážky práce",
+    "profileCaseDrink": "Android aplikácia funguje offline a zachová novšie záznamy pri zmene nastavení.",
+    "profileCaseSite": "Dvojjazyčný web vytvorený s využitím AI. Zdroj a testy sú verejné.",
+    "profileWebsite": "Portfólio na pukac.github.io",
+    "optotuneCaseTitle": "Modernizácia a údržba Optotune Cockpit",
+    "optotuneCaseType": "Desktopový softvér pre optické zariadenia a kamery",
+    "optotuneCaseLink": "Modernizácia Optotune Cockpit",
+    "optotuneCaseBrief": "Modernizovať desktopovú aplikáciu a ďalej rozširovať podporu zariadení.",
+    "optotuneCaseRole": "Zodpovedám za vývoj a údržbu Cockpitu v C# a WPF. Pracujem aj na C# knižniciach a integračných testoch, ktoré pomocou skriptov overujú funkcie na pripojených zariadeniach.",
+    "optotuneCaseResult": "Vydanie 1.0.9659 potvrdzuje prechod na .NET 10, zlepšenia pri kamerách a rozšírenie hlásení pádov. Podrobnejšie hlásenia od používateľov mi pomohli nájsť príčiny chýb.",
+    "optotuneDownloadLink": "Verejné poznámky k vydaniu Optotune",
+    "profileCaseOptotune": "Migrácia na .NET 10, diagnostika pádov a ďalší vývoj aplikácie pre optické zariadenia a kamery.",
+    "caseDetails": "Ako som to riešil",
+    "drinkCaseSummary": "Aplikácia eviduje pitný režim aj offline. Pri zmene nastavení zachová novšie záznamy.",
+    "webCaseSummary": "Dvojjazyčný web s ukážkami práce, zdieľateľnými odkazmi a PDF profilmi.",
+    "optotuneCaseSummary": "Previedol som Cockpit z .NET Framework na .NET 10. Doplnil som hlásenia pádov a pokračujem v údržbe aplikácie, ktorá obsluhuje optické zariadenia a kamery.",
+    "experienceMore": "Ďalšie projekty",
+    "experienceOptotune": "Zodpovedám za vývoj a údržbu Cockpitu v C# a WPF vrátane SDK a inštalátorov. Vyvíjam aj softvér na testovanie a kalibráciu zariadení.",
+    "experienceMuehlbauer": "Vyvíjal som softvér v C# a C++ na personalizáciu čipov a overovanie zapísaných údajov pri výrobe preukazov totožnosti.",
+    "notesMore": "Otvoriť poznámky",
+    "storageChecksLink": "Kontroly úložiska",
+    "aiSectionTitle": "Od meraní k diagnostike",
+    "aiSectionCopy": "Z nameraných údajov sa dá pripraviť HTML report na mieru. Python vyhodnotí merania a označí odchýlky. AI pomôže navrhnúť zhrnutie a výsledok porovnám s pôvodnými hodnotami.",
+    "demoLink": "Otvoriť ukážku so syntetickými meraniami",
+    "demoTitle": "HTML diagnostika meraní",
+    "profileDemoCopy": "Ukážka vyhodnotenia odchýlok a kontroly zhrnutia s AI na syntetických dátach.",
+    "optotuneCaseNext": "Aktuálne vyvíjam C# knižnicu pre integráciu kamier.",
+    "clubHeading": "Vedenie a trénerstvo",
+    "clubCopy": "V Polar Foxes Sereď trénujem prípravku. Baví ma vymýšľať hry, do ktorých sa zapoja všetky deti. Som aj vo vedení klubu, kde pomáham s jeho chodom a rozvojom. Keď narazíme na problém, hľadáme spolu riešenie.",
+    "clubSiteLink": "Klubový web",
+    "clubArticleLink": "Ukážka klubovej komunikácie",
+    "clubAiCopy": "Pri príprave tréningu mi AI pomáha s prvým návrhom. Cvičenia potom vyberám a upravujem podľa toho, čo moja skupina zvládne.",
+    "noteDemoLink": "Pozrieť HTML ukážku diagnostiky"
   },
   "en": {
-    "title": "Ján Janda — Software, AI & Web | Full remote B2B",
-    "description": "C#/.NET and Python development, AI automation and web solutions. Ján Janda — fully remote B2B collaboration for teams and defined projects.",
+    "title": "Ján Janda | C#/.NET, Python & Practical AI",
+    "description": "Desktop applications, device integrations and data tools in C#/.NET and Python. AI-assisted development, diagnostics and documentation. Remote B2B.",
     "skip": "Skip to content",
     "navWork": "Work",
     "navNotes": "Notes",
     "navAbout": "About",
     "navLabel": "Main navigation",
     "heroEyebrow": "Fully remote · B2B collaboration",
-    "heroTitle": "Software.<br>AI & websites.<br><em>For your project.</em>",
-    "heroCopy": "I’m <strong>Ján Janda.</strong> I offer software development alongside AI automation and web solutions. As a technical contributor to your team or a partner for a defined project.",
-    "seeWork": "Explore my work",
+    "heroTitle": "Software engineering<br><em>and practical AI</em>",
+    "heroCopy": "I build desktop applications, device integrations and data tools in C#/.NET and Python. I have also built my own Android and web projects. I use AI daily for implementation, troubleshooting, documentation and data visualisation.",
+    "seeWork": "View selected projects",
     "moreAbout": "A little about me",
     "artCaption": "Every experience leaves a trace.",
     "artSide": "Personal portfolio / Ján Janda",
     "footCurious": "Always something to discover.",
     "scroll": "Work and experience",
-    "workLabel": "Experience & focus",
-    "workTitle": "From code<br>to the real world.",
-    "workIntro": "From optical device software and chip personalisation to my own Android applications and practical AI. Explore my specific contribution, technologies and approach in each area.",
-    "workNote": "Experience at Optotune and previous work at Muehlbauer sit alongside my own applications. This personal portfolio presents a professional overview without sharing internal employer code or data.",
+    "workTitle": "Professional experience",
     "filters": [
       [
         "all",
@@ -2324,266 +2371,244 @@ const CONTENT = {
       [
         "ai",
         "Practical AI"
-      ],
-      [
-        "community",
-        "Community"
       ]
     ],
     "filterLabel": "Filter topics",
     "results": "topics shown",
-    "mindsetLabel": "How I approach things",
-    "mindsetQuote": "Understand the problem. Try a solution. Make it useful for others, too.",
-    "notesLabel": "Working notes",
-    "notesTitle": "How I approach<br>your project.",
-    "notesIntro": "Four short working methods, from choosing an automation to writing a clear brief. Practical questions to help prepare our collaboration.",
+    "notesTitle": "Notes from practice",
     "readNote": "Read note",
-    "aboutLabel": "The person behind the work",
-    "aboutTitle": "Away from<br>the keyboard.",
-    "aboutOne": "I develop desktop software, device integrations and my own Android applications. My experience with optics, automation and chip personalisation informs my practical use of AI.",
-    "aboutTwo": "In floorball, I coach children and contribute to life at Polar Foxes Sereď. Training is a place for movement, cooperation and gradual improvement.",
-    "aboutThree": "Mountains, travel and time outdoors give me a different perspective. At work and beyond it, I value learning through concrete tasks and collaboration.",
-    "tagOutdoors": "Mountains & travel",
-    "tagLearning": "Learning by doing",
+    "aboutTitle": "About me",
+    "aboutTwo": "Outside work, I like to stay active. I play floorball, enjoy hiking in the mountains and go cycling. When I want to slow down, I do yoga.",
     "landscapeCaption": "BEYOND THE SCREEN, TOO.",
     "printProfile": "Download professional profile · PDF",
-    "footerLine": "Software, AI and web solutions.",
     "backTop": "Back to top ↑",
     "close": "Close",
     "detail": "More about this topic",
     "focus": "My focus",
     "approach": "How I approach it",
     "tools": "Tools & technologies",
-    "projectFoot": "Personal work experience · technical focus and approach.",
     "printSubtitle": "Software development | AI automation & web solutions | Fully remote B2B",
-    "printIntro": "I offer C#/.NET desktop and Android development, Python tools, AI automation and web solutions. For teams and defined projects, on a fully remote B2B basis.",
+    "printIntro": "I build desktop apps, device integrations and data tools in C#/.NET and Python. I have also built Android and web projects. I am open to remote B2B work.",
     "printWork": "Selected areas of work",
     "printSkills": "Technologies",
     "printPersonal": "Beyond work",
-    "contactCta": "Let’s discuss working together",
-    "contactHint": "Connect with me on LinkedIn",
+    "contactCta": "Contact me on LinkedIn",
     "navContact": "Work together",
-    "offersLabel": "Two disciplines. One partner.",
     "softwareTitle": "Software development",
-    "softwareCopy": "Desktop and Android applications, Python tools and integrations. From development to troubleshooting and a clear handover.",
-    "softwareTags": "C# / .NET / Python / Android",
-    "softwareLink": "Software experience",
-    "aiTitle": "AI automation & web solutions",
-    "aiCopy": "Repetitive-task automation, practical AI workflows and web solutions. From a defined brief to a usable result.",
-    "aiTags": "Automation / AI / Web",
-    "aiLink": "AI in practice",
-    "heroEvidenceLabel": "In practice",
-    "heroEvidence": "Software for optical devices at Optotune.",
-    "heroApproach": "Understand. Design. Verify.",
+    "softwareCopy": "Desktop, Android and web projects. My technical software work also covers .NET migrations, SDKs and device integration.",
+    "softwareLink": "DrinkWater Ritual case study",
+    "aiTitle": "AI in everyday workflows",
+    "aiCopy": "I use AI in development, writing guides and analysing measurements. When building diagnostic tools, I check conclusions against the input data.",
+    "aiLink": "AI SITES case study",
     "externalTab": "opens in a new tab",
     "printContact": "Connect on LinkedIn: ",
     "projects": [
       {
         "id": "cockpit",
         "cat": "engineering",
-        "title": "Software for the world of optics",
+        "title": "Optotune Cockpit and SDKs",
         "tags": "Optotune Cockpit · C# · WPF",
-        "desc": "Desktop applications where code meets a physical device.",
-        "focus": "I work with Optotune Cockpit desktop software and its ecosystem. My topics include WPF, device communication, dependencies, installers and .NET modernisation.",
-        "approach": "A change involves the whole workflow: how the application builds, how it installs and what the person using it experiences. Modernisation also involves compatibility and verification with real hardware.",
-        "tools": "C# / .NET / WPF / MVVM / WixSharp / GitLab CI"
+        "desc": "Migration to .NET 10, crash diagnostics and ongoing development for optical devices and cameras.",
+        "focus": "I maintain and develop Cockpit in C# and WPF. I also work on C# libraries and scripted integration tests that verify functionality on connected devices.",
+        "tools": "C# / .NET / WPF / SDK / Python",
+        "links": [
+          {
+            "case": "case-optotune",
+            "label": "optotuneCaseLink"
+          },
+          {
+            "href": "https://www.optotune.com/software-download/",
+            "label": "productReleasesLink"
+          }
+        ]
       },
       {
         "id": "smartcards",
         "cat": "engineering",
-        "title": "Software for smart cards and identity documents",
+        "title": "Chip personalisation for identity documents",
         "tags": "Muehlbauer · C# · C++ · RFID",
-        "desc": "Previous experience in chip encoding and personalisation for identity documents, ePassports and driving licences.",
-        "focus": "At Muehlbauer, I developed C#/C++ libraries and tools for chip initialisation and personalisation for identity documents, ePassports, driving licences and other smart cards. The work connected personalisation machines, readers and project-specific requirements.",
-        "approach": "I also developed a WPF desktop tool with PC/SC reader support, APDU command execution, XML configuration and communication logging. My experience includes an Android tool built with Xamarin.Android to read, write and format ISO15693 chips through NFC.",
-        "tools": "C# / C++ / WPF / PC/SC / APDU / RFID / NFC / Xamarin.Android",
+        "desc": "C# and C++ software for ID-card production.",
+        "focus": "I built a WPF tool for testing smart cards.",
+        "tools": "C# / C++ / WPF",
         "foot": "Previous professional experience · Muehlbauer"
       },
       {
         "id": "jjpoems",
         "cat": "mobile",
-        "title": "JJ Poems — my Android journal",
+        "title": "JJ Poems for Android",
         "tags": "Personal application · .NET MAUI · C# · XAML",
-        "desc": "Personal writing, thoughts and poetry, with local profiles, a calendar and data backup.",
-        "focus": "My own Android application for capturing thoughts, journal entries and poetry. I implemented quick writing, draft recovery, local profiles, a monthly calendar and JSON export/import.",
-        "approach": "The project combines XAML screen design, C# application logic and local data storage. It uses .NET MAUI and the MVVM pattern to separate screens from their behaviour. Colour themes and export through Android sharing support everyday use.",
-        "tools": ".NET MAUI / C# / XAML / Android / MVVM / JSON",
-        "foot": "Personal project · Android application"
+        "desc": "A personal journal with draft recovery.",
+        "focus": "I built local profiles, draft recovery and journal import and export using JSON.",
+        "tools": ".NET MAUI / C# / XAML",
+        "foot": "Personal project · Android application",
+        "links": [
+          {
+            "href": "https://github.com/Pukac/JJovky",
+            "label": "sourceLink"
+          },
+          {
+            "href": "https://github.com/Pukac/JJovky/tree/main/Tests/StorageChecks",
+            "label": "storageChecksLink"
+          }
+        ]
       },
       {
         "id": "drinkwater",
         "cat": "mobile",
-        "title": "DrinkWater Ritual — my Android app",
+        "title": "DrinkWater Ritual for Android",
         "tags": "Personal application · .NET for Android · C# · PWA",
-        "desc": "Water intake logging with daily goals, history, reminders and data export.",
-        "focus": "My own water intake tracker, built with C# and .NET for Android. It includes quick logging, daily goals, history and statistics, system and custom reminders, and local storage with CSV export and JSON backup.",
-        "approach": "The project also has a separate HTML, CSS and JavaScript web/PWA implementation. The Android application and PWA have separate data and capabilities. I focus on a clear daily overview, reminder management and portable exports of user records.",
-        "tools": "C# / .NET for Android / Android reminders / JSON / CSV / HTML / CSS / JavaScript / PWA",
-        "foot": "Personal project · Android application and separate web/PWA variant"
+        "desc": "An offline water intake tracker.",
+        "focus": "See the case study for technical decisions and data checks.",
+        "tools": ".NET for Android / C#",
+        "foot": "Personal project · Android application and separate web/PWA variant",
+        "links": [
+          {
+            "case": "case-drinkwater",
+            "label": "softwareLink"
+          }
+        ]
       },
       {
         "id": "automation",
         "cat": "engineering",
-        "title": "Automation machines, readers and printers",
+        "title": "Machine control and label printing",
         "tags": "Muehlbauer · C++ · C# WinForms · SQL",
-        "desc": "Machine process control and device integration, from service interfaces to label printing.",
-        "focus": "My previous work included C++ process control for automation machines, TCP/IP communication with Beckhoff PLCs and C# WinForms service interfaces. I worked with machine configuration and state diagrams for process modules.",
-        "approach": "One concrete example is a C# library for USB label printing on a Zebra ZT230, using SQL data and ZPL II configuration. Another integration involved a serial UHF reader, including command construction, CRC calculation and communication testing.",
-        "tools": "C++ / C# / WinForms / TCP/IP / Beckhoff PLC / SQL / ZPL II / USB / COM",
+        "desc": "Industrial automation software and service interfaces.",
+        "focus": "I developed machine control software in C++ and a C# library for printing labels from database records.",
+        "tools": "C++ / C# / WinForms / SQL",
         "foot": "Previous professional experience · Muehlbauer"
-      },
-      {
-        "id": "sdk",
-        "cat": "engineering",
-        "title": "Helping hardware speak software",
-        "tags": "SDKs · Python · C#",
-        "desc": "Optical component control, integration and communication diagnostics.",
-        "focus": "I work on SDKs and integration tasks for ICC and MRE controller boards. I connect application code with communication and the behaviour of the physical device.",
-        "approach": "Readable interfaces, clear examples and diagnostics matter. When investigating a fault, I try to distinguish application, driver, communication and device behaviour.",
-        "tools": "Python / C# / C++ interop / Serial / Ethernet"
       },
       {
         "id": "vision",
         "cat": "engineering",
-        "title": "From an image to a measurement",
+        "title": "Camera measurement tools",
         "tags": "Cameras · OpenCV · Automation",
-        "desc": "Camera integration, image processing and understandable measurement data.",
-        "focus": "I work with cameras and measurement tools, from image acquisition to processing and evaluation. Plotting and comparing measurement data are part of that work, too.",
-        "approach": "The camera, timing and data processing have to work together. I care about a repeatable process and results that make sense to both developers and colleagues taking measurements.",
-        "tools": "Python / OpenCV / Basler Pylon / PyQt / C#"
+        "desc": "Image processing and comparison of measurement results.",
+        "focus": "I work on tools that process camera images and plot the results for comparison.",
+        "tools": "Python / OpenCV"
       },
       {
         "id": "python",
         "cat": "engineering",
-        "title": "An easier first step",
+        "title": "Python environment setup",
         "tags": "Python · VS Code · Onboarding",
-        "desc": "Environment setup and workflows people can find their way through.",
-        "focus": "I prepare guides and helper scripts for Python setup, project environments and development tools. The goal is to help a new user run a first example and verify their setup.",
-        "approach": "Instructions should lead to a concrete action and a clear check. I refine the materials in response to questions and problems that appear during first use.",
-        "tools": "Python / venv / pip / VS Code / Git / Batch"
+        "desc": "Guides and scripts for running a first example.",
+        "focus": "I wrote a setup guide and a check colleagues can use to verify their environment.",
+        "tools": "Python / venv / VS Code"
       },
       {
         "id": "ai",
         "cat": "ai",
-        "title": "Making AI approachable",
+        "title": "Guides for AI-assisted development",
         "tags": "Codex · Copilot · Sharing experience",
-        "desc": "Practical examples and guides for colleagues getting started with AI.",
-        "focus": "I prepare practical Codex and Copilot material: first tasks, tool setup and accessible workflows. I also work on guidance for responsible AI use.",
-        "approach": "A useful first step is a small, concrete task with a result I can check. I’m also interested in explaining AI’s possibilities and limits without unnecessary complexity.",
-        "tools": "Codex / Microsoft Copilot / VS Code / Documentation"
-      },
-      {
-        "id": "floorball",
-        "cat": "community",
-        "title": "Room to grow on the court",
-        "tags": "Polar Foxes Sereď · Floorball",
-        "desc": "Coaching children, teamwork and everyday club life.",
-        "focus": "At Polar Foxes Sereď, I coach floorball and contribute to club activities. I prepare training sessions, develop individual skills and help with club communication and content.",
-        "approach": "With children, I look for a balance of play, movement and learning. Clear tasks, everyone’s involvement and responsibility towards the team matter.",
-        "tools": "Session planning / Games / Team communication / Club content"
+        "desc": "Practical examples and guides for colleagues.",
+        "focus": "I use AI daily in development and write setup guides, practice tasks and examples of output checks for colleagues.",
+        "tools": "Codex / Copilot",
+        "links": [
+          {
+            "case": "case-ai-sites",
+            "label": "aiLink"
+          }
+        ]
       }
     ],
     "notes": [
       {
-        "id": "ai-first",
-        "cat": "PRACTICAL AI",
-        "title": "Which task should you automate first?",
-        "desc": "Start with a repeatable step, a clear output and a way to check it.",
-        "lead": "I would choose a first automation by asking whether we can define its input, expected output and the point where a person should decide.",
-        "paragraphs": [
-          "First, write down one workflow as it happens today. Where does the information come from, who handles it and what should be ready at the end? This helps separate the problem from any particular AI tool.",
-          "A useful starting point is a recurring task with a limited scope that can be checked on a small sample. If a simple rule or script can solve it, AI may not be needed.",
-          "Illustrative example using synthetic data: messages reading “address change”, “invoice question” and “unclear request” need to be assigned to work categories. The output could be a suggested category and a short explanation. The unclear message goes back to a person; no customer reply is sent automatically.",
-          "Before running the workflow, define what a wrong result looks like: a mistaken category, missing information or duplicate processing. Verification should cover these cases as well as the successful path.",
-          "Decide whether to expand based on measured human effort, corrections and operating costs. The aim of the first step is a workflow that is useful and can be checked."
-        ]
-      },
-      {
         "id": "debugging",
         "cat": "SOFTWARE ENGINEERING",
-        "title": "Observe first. Then fix.",
-        "desc": "Narrowing down a fault between an application and a physical device.",
-        "lead": "In diagnostics, I separate what we actually observe from the explanation we currently suspect.",
+        "title": "When a camera stops sending images after reconnecting",
+        "desc": "How I narrow down a fault between an app and a device.",
+        "lead": "When a camera stops sending images after reconnecting, I first record the app version and the steps that reproduce the problem.",
         "paragraphs": [
-          "I would start with a short record: what should have happened, what actually happened and which steps reproduce the problem. Include the application version, connection type and time of occurrence. “The camera does not work” is broad; “the application receives no image after reconnection” describes a specific path.",
-          "Next, divide that path into layers: the application, driver or library, data transport and device. Each test should answer one question. Is the device reachable? Does a minimal example work outside the application? Does the same input produce the same result?",
-          "Illustrative example using synthetic data: a diagnostic log contains “command sent” but no “response received”. That does not identify a device fault. A useful next step may be checking communication with a separate tool and comparing the timing.",
-          "Change one thing at a time and record the outcome. Remove sensitive information before sharing logs. After a fix, repeat the original sequence and a related failure case, such as disconnection during communication.",
-          "For remote work, agree on access to a test device and someone available beside the hardware. Remote log analysis cannot replace physical verification where the problem requires it."
+          "I then check the app, driver and connection one at a time. If the behaviour changes, I can trace it to a specific step.",
+          "After a fix, I repeat the original scenario and test a disconnect during communication. I remove sensitive details from diagnostic logs before sharing them."
         ]
       },
       {
-        "id": "remote-brief",
-        "cat": "REMOTE COLLABORATION",
-        "title": "A clear brief makes the first week count.",
-        "desc": "What to clarify before a remote B2B project starts.",
-        "lead": "You do not need an extensive specification for the first conversation. You need a clear problem, a sample input and an idea of a completed result.",
+        "id": "ai-first",
+        "cat": "PRACTICAL AI",
+        "title": "When a script is enough and where AI helps",
+        "desc": "One example of a Python calculation and an AI-assisted summary.",
+        "lead": "When I need to find readings above a limit, I calculate that in Python. The rule is clear and I can trace each result to a row in the table.",
         "paragraphs": [
-          "I would prepare five things: who the solution should help, which step is not working today, what information is available, what must stay intact and how you will accept the result. Mark any unanswered point as an open question.",
-          "Illustrative example using synthetic data: two spreadsheets contain item records. The task is to compare them by identifier and produce a list of differences. The first output should preserve the original files, flag duplicates and explain incomplete rows. This is a more precise starting point than “we need data automation”.",
-          "Next, agree on the boundaries of the delivery. Does it include only the tool, or also installation, documentation and training? Which systems must it support, and who will decide when a requirement is unclear?",
-          "For remote work, one brief owner, a shared decision record and regular demonstrations of progress can help. Arrange access and shareable test data according to the task.",
-          "A first milestone can be a small working part with a clear acceptance check. Scope, timing and the way of working then rest on a shared understanding of the work."
-        ]
-      },
-      {
-        "id": "web-next-step",
-        "cat": "WEB SOLUTIONS",
-        "title": "What should the visitor do next?",
-        "desc": "A website starts with a visitor’s task and leads to a clear way to get in touch.",
-        "lead": "For a presentation website, I would first define the visitor’s next decision. Design and content should help them take that step.",
-        "paragraphs": [
-          "The introduction should answer three questions: what you offer, who it helps and what an interested visitor should do next. An impressive slogan may not answer them. Support the contact invitation with a concrete offer.",
-          "Illustrative example using a synthetic brief: a small company wants to bring its manual reports together. A visitor should find the relevant kind of solution, understand the intended output and know what information to send. I would not design a first-contact form with dozens of mandatory fields for this step.",
-          "Build trust with work people can inspect. Explain a project’s problem, your own role, the result and the solution’s limits. A working example or public source can support the claim; a list of technologies alone does not explain it.",
-          "Checks should also cover a narrow screen, keyboard navigation, readable text and clear link names. Both language versions need to offer the same next step.",
-          "When reviewing the website, I would look at relevant enquiries and recurring questions, then refine the content accordingly. Visitor numbers provide context, but do not by themselves show whether the website helps start a working relationship."
-        ]
+          "AI helps me draft a short summary for someone who needs to understand the results quickly. I check the counts, values and wording against the inputs.",
+          "The HTML demo shows the entire process using synthetic measurements."
+        ],
+        "demo": true
       }
     ],
     "noteType": "Working method",
     "noteLink": "Link to this note",
     "printAction": "Print profile",
-    "showcaseLabel": "AI SITES · personal project",
-    "showcaseTitle": "This portfolio.<br>From brief to detail.",
-    "showcaseIntro": "A working example of a presentation website: explore the languages, interactions and contact journey yourself. AI supported its design, content and implementation.",
-    "showcaseBriefTitle": "The brief",
-    "showcaseBrief": "Present two equally important services: software development and AI automation with web solutions. Help visitors assess the fit and start a conversation.",
-    "showcaseBuildTitle": "The solution",
-    "showcaseBuild": "A lightweight static website in Slovak and English. Readable typography, filterable work areas, shareable notes and a concise downloadable profile.",
-    "showcaseVerifyTitle": "Verification",
-    "showcaseVerify": "Regression checks for language restoration and browser checks of visitor journeys. AI suggestions are reviewed for content, functionality and layout.",
-    "showcaseTry": "Explore the Slovak version",
-    "showcaseNote": "Read the web design approach",
-    "showcaseCaption": "Personal project · part of the AI SITES showcase",
-    "processLabel": "Working together",
-    "processTitle": "A clear brief.<br>A tangible result.",
-    "processIntro": "Fully remote B2B work can start with a defined deliverable or a contribution to your team. We agree the scope and way of working around your needs.",
-    "step1Title": "Define the goal",
-    "step1Copy": "Review the problem, sample inputs, constraints and acceptance criteria. Agree what should be complete at the end.",
-    "step2Title": "Show the solution",
-    "step2Copy": "Agree the approach and checkpoints. Regular demonstrations help validate the direction and resolve open questions.",
-    "step3Title": "Verify and hand over",
-    "step3Copy": "Agree verification, source files and usage instructions as part of the scope. Plan further development around your needs.",
-    "remoteHardware": "For device integrations, we agree on a test environment and any necessary hands-on support with the hardware.",
-    "contactLabel": "Start a conversation",
-    "contactTitle": "What would you<br>like to move forward?",
-    "contactCopy": "Tell me about the problem, the output you need and your time frame. We can discuss development, automation, a website or a role within your team.",
+    "showcaseLabel": "Personal website on GitHub Pages",
+    "showcaseTitle": "AI SITES portfolio",
+    "showcaseBrief": "Make both areas of work easy to explore in either language.",
+    "showcaseBuild": "I chose the projects and structured the site. I used AI to draft copy, explore layouts and help implement the site.",
+    "showcaseVerify": "I checked language switching, links, keyboard navigation and the mobile layout.",
+    "showcaseTry": "Open the Slovak version of the site",
+    "contactTitle": "Have a project in mind?",
+    "contactCopy": "Tell me what you’re trying to solve and what you need delivered. If you can share a sample input, include it.",
     "contactButton": "Message me on LinkedIn",
     "contactMeta": "Fully remote · B2B · scope by agreement",
     "profileTitle": "Professional profile",
     "profileServices": "How I can help",
     "profileExperience": "Technical background",
-    "profileExperienceCopy": "At Optotune, I work on desktop software, SDKs and optical devices. My previous work at Muehlbauer covered C#/C++ software for automation machines and chip personalisation for identity documents, ePassports and driving licences. My own Android projects, JJ Poems and DrinkWater Ritual, combine interface design, application logic and local data.",
-    "profileOfferSoftware": "C#/.NET desktop and Android applications, Python tools, integrations and troubleshooting.",
-    "profileOfferAi": "AI automation for recurring tasks, practical workflows and presentation websites.",
-    "profileMethod": "From problem to delivery: a shared brief, regular demonstrations, verification and a handover with clear instructions.",
-    "profilePersonal": "Outside development, I coach children in floorball and contribute to Polar Foxes Sereď club activities.",
-    "profileFooter": "Software development · AI automation · web solutions",
+    "profileExperienceCopy": "At Optotune, I maintain and develop Cockpit in C# and WPF, including SDKs and installers. I also build software to test and calibrate devices. At Muehlbauer, I developed C# and C++ software for chip personalisation and data validation in ID-card production.",
+    "profileOfferSoftware": "C#/.NET applications and Python tools, .NET upgrades, diagnostics and device integration through SDKs.",
+    "profileOfferAi": "I use AI for implementation, troubleshooting, documentation and data visualisation. I check conclusions against the inputs.",
+    "profilePersonal": "I coach young players and serve on the board at Polar Foxes Sereď. I help run the club and use AI to draft training sessions.",
+    "profileFooter": "Software engineering · AI in everyday workflows",
     "profileAria": "Ján Janda professional profile",
-    "footerMeta": "Fully remote · B2B collaboration",
-    "profileStack": "C# / C++ / .NET / WPF / .NET MAUI / Android / Python / SDK / RFID / PC/SC",
-    "aboutEducation": "My technical education at the Slovak University of Technology in Trnava includes an Erasmus+ study stay at TalTech in Tallinn."
+    "profileStack": "C# / .NET / WPF / C++ / Python / SDK / Android",
+    "aboutEducation": "My technical education at the Slovak University of Technology in Trnava includes an Erasmus+ study stay at TalTech in Tallinn.",
+    "casesTitle": "Selected projects",
+    "caseBriefTitle": "The brief",
+    "caseRoleTitle": "My approach",
+    "caseResultTitle": "Outcome and verification",
+    "drinkCaseType": "Android app and separate web prototype",
+    "drinkCaseTitle": "DrinkWater Ritual",
+    "drinkCaseBrief": "Log water intake and set reminders offline.",
+    "drinkCaseRole": "I built the Android app in C#. Before applying an update, the store reads the latest data, so editing reminders preserves newer entries.",
+    "drinkCaseResult": "The Android app supports CSV export and recovery from a JSON backup. Data checks cover concurrent writes, invalid data and recovery.",
+    "drinkDocsLink": "DrinkWater architecture",
+    "drinkChecksLink": "DrinkWater data checks",
+    "portfolioSourceLink": "Portfolio source code",
+    "portfolioChecksLink": "Portfolio tests",
+    "sourceLink": "Source code",
+    "productReleasesLink": "Optotune Cockpit and SDK releases",
+    "profileCases": "Selected work",
+    "profileCaseDrink": "The Android app works offline and preserves newer entries when settings change.",
+    "profileCaseSite": "A bilingual site built with AI assistance. Its code and tests are public.",
+    "profileWebsite": "Portfolio at pukac.github.io",
+    "optotuneCaseTitle": "Modernising and maintaining Optotune Cockpit",
+    "optotuneCaseType": "Desktop software for optical devices and cameras",
+    "optotuneCaseLink": "Optotune Cockpit modernisation",
+    "optotuneCaseBrief": "Modernise the desktop application and continue extending device support.",
+    "optotuneCaseRole": "I maintain and develop Cockpit in C# and WPF. I also work on C# libraries and scripted integration tests that verify functionality on connected devices.",
+    "optotuneCaseResult": "Release 1.0.9659 documents the move to .NET 10, camera improvements and expanded crash reporting. More informative reports from users helped me diagnose issues.",
+    "optotuneDownloadLink": "Public Optotune release notes",
+    "profileCaseOptotune": "Migration to .NET 10, crash diagnostics and ongoing development for optical devices and cameras.",
+    "caseDetails": "How I approached it",
+    "drinkCaseSummary": "An offline water intake tracker that preserves newer entries when settings change.",
+    "webCaseSummary": "A bilingual website with work examples, shareable links and downloadable profiles.",
+    "optotuneCaseSummary": "I migrated Cockpit from .NET Framework to .NET 10 and added crash reporting. I continue to maintain the application, which supports optical devices and cameras.",
+    "experienceMore": "More projects",
+    "experienceOptotune": "I maintain and develop Cockpit in C# and WPF, including SDKs and installers. I also build software to test and calibrate devices.",
+    "experienceMuehlbauer": "I developed C# and C++ software for chip personalisation and data validation in ID-card production.",
+    "notesMore": "Open the notes",
+    "storageChecksLink": "Storage checks",
+    "aiSectionTitle": "From measurements to diagnostics",
+    "aiSectionCopy": "Measurement data can be turned into a tailored HTML report. Python evaluates the readings and flags exceptions. AI helps draft a summary, which I check against the original values.",
+    "demoLink": "View the demo with synthetic measurements",
+    "demoTitle": "HTML measurement diagnostics",
+    "profileDemoCopy": "A synthetic-data demo that flags readings above a limit and checks an AI-assisted summary.",
+    "optotuneCaseNext": "I am currently developing a C# library for camera integration.",
+    "clubHeading": "Club leadership and coaching",
+    "clubCopy": "At Polar Foxes Sereď, I coach young players. I enjoy coming up with games that get every child involved. I also serve on the board, where I help run and develop the club. When problems come up, we work through them together.",
+    "clubSiteLink": "Club website",
+    "clubArticleLink": "Example of my club writing",
+    "clubAiCopy": "I use AI to help draft a training session. I then choose and adapt the drills to suit the group.",
+    "noteDemoLink": "View the HTML diagnostics demo"
   }
 };
 function restoreLanguage(){
@@ -2603,6 +2628,8 @@ let openRecord=null;
 const $=s=>document.querySelector(s);
 function element(tag,cls,text){const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el;}
 function icon(name){const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.classList.add('icon');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');const path=document.createElementNS(svg.namespaceURI,'path');path.setAttribute('d',{outbound:'M5 19 19 5M5 5h14v14',down:'M12 4v16m-6-6 6 6 6-6'}[name]);svg.append(path);return svg;}
+function caseUrl(id){return '?lang='+language+'#'+id;}
+function demoUrl(){return 'diagnostika-merani.html?lang='+language;}
 function render(){
  const c=CONTENT[language]; document.documentElement.lang=language;document.title=c.title;$('meta[name="description"]').content=c.description;
  document.querySelector('meta[property="og:title"]').content=c.title;document.querySelector('meta[property="og:description"]').content=c.description;
@@ -2610,13 +2637,26 @@ function render(){
  document.querySelectorAll('[data-html]').forEach(el=>el.innerHTML=c[el.dataset.html]);
  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===language)));
  $('#main-nav').setAttribute('aria-label',c.navLabel);$('#filters').setAttribute('aria-label',c.filterLabel);$('#dialog-close').setAttribute('aria-label',c.close);
- $('#download-profile').href='output/pdf/jan-janda-profile-'+language+'.pdf';$('#print-content').setAttribute('aria-label',c.profileAria);$('#showcase-language').href='?lang='+(language==='sk'?'en':'sk')+'#showcase';
+ $('#download-profile').href='output/pdf/jan-janda-profile-'+language+'.pdf';$('#print-content').setAttribute('aria-label',c.profileAria);$('#showcase-language').href='?lang='+(language==='sk'?'en':'sk')+'#case-ai-sites';
+ document.querySelectorAll('[data-case]').forEach(link=>link.href=caseUrl(link.dataset.case));
+ document.querySelectorAll('[data-demo]').forEach(link=>link.href=demoUrl());
  $('#filters').replaceChildren(...c.filters.map(([id,label])=>{const b=element('button','filter',label);b.type='button';b.dataset.filter=id;b.setAttribute('aria-pressed',String(activeFilter===id));b.addEventListener('click',()=>setFilter(id));return b;}));
  $('#projects').replaceChildren(...c.projects.map(p=>{
   const row=element('article','project');row.dataset.category=p.cat;
   const title=element('div','project-title');title.append(element('h3','',p.title),element('span','tag',p.tags));
-  const desc=element('p','project-desc',p.desc);const b=element('button','project-open');b.append(icon('outbound'));b.type='button';b.setAttribute('aria-label',c.detail+': '+p.title);b.addEventListener('click',()=>openDetail('project',p.id,b));
-  row.append(title,desc,b);return row;
+  const copy=element('div','project-copy');copy.append(element('p','project-desc',p.desc));
+  if(p.links){
+   const links=element('div','project-links');
+   for(const link of p.links){
+    const anchor=element('a','',c[link.label]);
+    anchor.href=link.case?caseUrl(link.case):link.href;
+    if(link.label==='sourceLink')anchor.setAttribute('aria-label',c[link.label]+' · '+p.title);
+    links.append(anchor);
+   }
+   copy.append(links);
+  }
+  const b=element('button','project-open');b.append(icon('outbound'));b.type='button';b.setAttribute('aria-label',c.detail+': '+p.title);b.addEventListener('click',()=>openDetail('project',p.id,b));
+  row.append(title,copy,b);return row;
  }));
  renderNotes();
  setFilter(activeFilter);renderPrint();
@@ -2627,8 +2667,8 @@ function setFilter(id){activeFilter=id;document.querySelectorAll('[data-filter]'
 function fillDialog(kind,id){const c=CONTENT[language];const record=(kind==='project'?c.projects:c.notes).find(p=>p.id===id);if(!record)return;
  $('#dialog-title').textContent=record.title;$('#dialog-category').textContent=kind==='project'?record.tags:record.cat;$('#dialog-lead').textContent=kind==='project'?record.desc:record.lead;
  const body=$('#dialog-body');body.replaceChildren();
- if(kind==='project'){[[c.focus,record.focus],[c.approach,record.approach],[c.tools,record.tools]].forEach(([heading,copy])=>{const s=element('section','dialog-section');s.append(element('h3','',heading),element('p','',copy));body.append(s);});}else{const s=element('div','dialog-section');record.paragraphs.forEach(p=>s.append(element('p','',p)));body.append(s);}
- $('#dialog-foot').textContent=record.foot||c.projectFoot;
+ if(kind==='project'){[[c.focus,record.focus],[c.tools,record.tools]].forEach(([heading,copy])=>{if(!copy)return;const s=element('section','dialog-section');s.append(element('h3','',heading),element('p','',copy));body.append(s);});}else{const s=element('div','dialog-section');record.paragraphs.forEach(p=>s.append(element('p','',p)));body.append(s);}
+ $('#dialog-foot').textContent=record.foot||'';$('#dialog-foot').hidden=!record.foot;
 }
 function openDetail(kind,id,trigger){lastDialogTrigger=trigger;openRecord={kind,id};fillDialog(kind,id);$('#detail-dialog').showModal();$('#dialog-close').focus();}
 function restoreDialogFocus(){openRecord=null;if(lastDialogTrigger?.isConnected)lastDialogTrigger.focus();}
@@ -2646,15 +2686,19 @@ function renderNotes(){
   const title=element('h3','',n.title);title.id='title-'+n.id;card.setAttribute('aria-labelledby',title.id);
   const details=element('details','');const summary=element('summary','',c.readNote);summary.append(element('span','sr-only',': '+n.title));
   const body=element('div','note-full');body.append(element('p','note-lead',n.lead));n.paragraphs.forEach(p=>body.append(element('p','',p)));
-  link.addEventListener('click',event=>{event.preventDefault();try{if(location.href!==link.href)history.pushState(null,'',link.href);}catch{}details.open=true;card.scrollIntoView({block:'start'});});
+  if(n.demo){
+   const demo=element('a','text-link',c.noteDemoLink);demo.href=demoUrl();demo.dataset.demo='';body.append(demo);
+  }
+  link.addEventListener('click',event=>{if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;event.preventDefault();try{if(location.href!==link.href)history.pushState(null,'',link.href);}catch{}details.open=true;card.scrollIntoView({block:'start'});});
   details.append(summary,body);card.append(title,meta,element('p','',n.desc),details);return card;
  }));
  revealLinkedNote(false);
 }
 function revealLinkedNote(scroll){
  let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}
+ if(id==='notes'){$('#notes-more').open=true;return;}
  if(!id.startsWith('note-'))return;
- const card=document.getElementById(id);if(!card)return;const details=card.querySelector('details');if(details)details.open=true;
+ const card=document.getElementById(id);if(!card?.matches('.note'))return;$('#notes-more').open=true;const details=card.querySelector('details');if(details)details.open=true;
  if(scroll)card.scrollIntoView({block:'start'});
 }
 window.addEventListener('hashchange',()=>revealLinkedNote(true));
@@ -2664,8 +2708,16 @@ function renderPrint(){
  root.append(element('p','print-kicker',c.profileTitle+' / Full remote B2B'),element('h1','','Ján Janda'),element('p','print-meta',c.profileFooter),element('p','',c.printIntro),element('h2','',c.profileServices));
  const columns=element('div','print-columns print-services');
  [[c.softwareTitle,c.profileOfferSoftware],[c.aiTitle,c.profileOfferAi]].forEach(([title,copy])=>{const part=element('article','');part.append(element('h3','',title),element('p','',copy));columns.append(part);});
- root.append(columns,element('h2','',c.profileExperience),element('p','',c.profileExperienceCopy),element('h2','',c.processLabel),element('p','',c.profileMethod),element('h2','',c.printSkills),element('p','',c.profileStack),element('p','',c.profilePersonal));
- const bottom=element('p','print-bottom',c.printContact);const link=element('a','','linkedin.com/in/ján-janda-0052a4221');link.href='https://www.linkedin.com/in/j%C3%A1n-janda-0052a4221/';bottom.append(link);root.append(bottom);
+ root.append(columns,element('h2','',c.profileExperience),element('p','',c.profileExperienceCopy),element('h2','',c.profileCases));
+ for(const [label,id,summary] of [['Optotune Cockpit','case-optotune',c.profileCaseOptotune],[c.drinkCaseTitle,'case-drinkwater',c.profileCaseDrink],[c.showcaseTitle,'case-ai-sites',c.profileCaseSite]]){
+  const row=element('p','');const link=element('a','',label);link.href='https://pukac.github.io/'+caseUrl(id);row.append(link,' — '+summary);root.append(row);
+ }
+ const demo=element('a','',c.demoTitle);demo.href='https://pukac.github.io/'+demoUrl();
+ const example=element('p','');example.append(demo,' — '+c.profileDemoCopy);root.append(example);
+ const club=element('a','',c.clubSiteLink);club.href='https://www.polarfoxes.sk/';
+ const role=element('p','',c.profilePersonal+' ');role.append(club);
+ root.append(element('h2','',c.printSkills),element('p','',c.profileStack),element('h2','','Polar Foxes Sereď'),role);
+ const bottom=element('p','print-bottom',c.printContact);const link=element('a','','linkedin.com/in/ján-janda-0052a4221');link.href='https://www.linkedin.com/in/j%C3%A1n-janda-0052a4221/';bottom.append(link,' · ');const website=element('a','',c.profileWebsite);website.href='https://pukac.github.io/'+caseUrl('showcase');bottom.append(website);root.append(bottom);
 }
 render();
 revealLinkedNote(true);

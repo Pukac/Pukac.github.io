@@ -15,8 +15,11 @@ Visit `http://127.0.0.1:8765/`. No JavaScript packages or build step are needed 
 ## Visitor guide
 
 - Choose SK/EN in the header. The explicit `?lang=en` or `?lang=sk` URL takes precedence over a saved preference, making the language shareable.
-- Select a work filter or open a work area for details. Close its dialog with the close button, Escape or the backdrop.
-- Expand a working note with its summary. Its arrow link opens the note and provides a URL such as `?lang=en#note-remote-brief`.
+- Open the DrinkWater Ritual, Optotune Cockpit or AI SITES case study from the introduction. The personal projects link to their public source and verification material. The Cockpit case study links to Optotune’s public release notes and download page. Case study URLs include the selected language and the case fragment.
+- Open the measurement diagnostics example from the AI workflows section to inspect a bilingual HTML report with synthetic data.
+- Expand the technical catalogue under Professional experience to use the filters or open a work area. Close its dialog with the close button, Escape or the backdrop.
+- Open the notes for short articles on automation and device diagnostics. Each note has a shareable URL such as `?lang=en#note-debugging` that opens the matching disclosure.
+- The automation note links to the diagnostics demo so readers can compare the Python calculation with the AI-assisted summary.
 - Download the profile from About. The selected language chooses the matching PDF.
 - Use the collaboration section's LinkedIn action to start a conversation. The website does not submit messages or collect form data.
 
@@ -26,6 +29,7 @@ The Slovak work areas and full notes are also in the initial HTML, so they remai
 
 ```sh
 node --test tests/*.test.cjs
+python scripts/export-diagnostics-demo.py
 python scripts/export-profiles.py
 python scripts/package-share.py
 ```

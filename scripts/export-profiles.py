@@ -42,6 +42,9 @@ styles = {
 def p(text, style='body'):
     return Paragraph(escape(text), styles[style])
 
+def anchor(text, href):
+    return f'<link href="{escape(href, quote=True)}" color="#4c5844"><u>{escape(text)}</u></link>'
+
 def decorate(canvas, doc):
     canvas.saveState()
     canvas.setFillColor(PAPER)
@@ -69,12 +72,24 @@ for language, c in CONTENT.items():
     offers.setStyle(TableStyle([('VALIGN',(0,0),(-1,-1),'TOP'),('LEFTPADDING',(0,0),(-1,-1),0),
                                ('RIGHTPADDING',(0,0),(-1,-1),16),('TOPPADDING',(0,0),(-1,-1),4),
                                ('BOTTOMPADDING',(0,0),(-1,-1),0)]))
+    portfolio = f'https://pukac.github.io/?lang={language}'
+    optotune = anchor('Optotune Cockpit', portfolio + '#case-optotune')
+    drinkwater = anchor(c['drinkCaseTitle'], portfolio + '#case-drinkwater')
+    ai_sites = anchor(c['showcaseTitle'], portfolio + '#case-ai-sites')
+    diagnostics = anchor(c['demoTitle'], f'https://pukac.github.io/diagnostika-merani.html?lang={language}')
+    club_site = anchor(c['clubSiteLink'], 'https://www.polarfoxes.sk/')
     flow += [offers, p(c['profileExperience'], 'heading'), p(c['profileExperienceCopy']),
-             p(c['processLabel'], 'heading'), p(c['profileMethod']),
+             p(c['profileCases'], 'heading'),
+             Paragraph(optotune + ' — ' + escape(c['profileCaseOptotune']), styles['body']),
+             Paragraph(drinkwater + ' — ' + escape(c['profileCaseDrink']), styles['body']),
+             Paragraph(ai_sites + ' — ' + escape(c['profileCaseSite']), styles['body']),
+             Paragraph(diagnostics + ' — ' + escape(c['profileDemoCopy']), styles['body']),
              p(c['printSkills'], 'heading'), p(c['profileStack']),
-             p(c['profilePersonal'], 'small'), Spacer(1, 8)]
-    label = 'LinkedIn: Ján Janda'
-    link = '<link href="https://www.linkedin.com/in/j%C3%A1n-janda-0052a4221/" color="#4c5844"><u>'+label+'</u></link>'
-    flow += [Paragraph(link, styles['body']), p(c['contactMeta'], 'small')]
+             p('Polar Foxes Sereď', 'heading'),
+             Paragraph(escape(c['profilePersonal']) + ' ' + club_site, styles['body']),
+             Spacer(1, 8)]
+    linkedin = anchor('LinkedIn · Ján Janda', 'https://www.linkedin.com/in/j%C3%A1n-janda-0052a4221/')
+    website = anchor(c['profileWebsite'], portfolio)
+    flow.append(Paragraph(f'{linkedin} · {website}', styles['body']))
     doc.build(flow, onFirstPage=decorate, onLaterPages=decorate)
     print(target)

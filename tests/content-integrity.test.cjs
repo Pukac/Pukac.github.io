@@ -30,6 +30,20 @@ test('project and note identities agree across languages', () => {
   }
 });
 
+test('project evidence links are available in both languages and the Slovak fallback', () => {
+  for (const [index, project] of content.sk.projects.entries()) {
+    assert.deepEqual(project.links, content.en.projects[index].links);
+    for (const link of project.links ?? []) {
+      const href = link.case ? '?lang=sk#' + link.case : link.href;
+      assert.ok(shell.includes('href="' + href + '"'), href);
+      assert.ok(link.case || new URL(href).protocol === 'https:', href);
+      for (const language of ['sk', 'en']) {
+        assert.ok(content[language][link.label]?.trim(), language + ': ' + link.label);
+      }
+    }
+  }
+});
+
 test('all static fragment links resolve to unique IDs', () => {
   const ids = [...shell.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
   assert.equal(new Set(ids).size, ids.length, 'Duplicate HTML/SVG ID');
