@@ -10,7 +10,7 @@ parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--output', type=Path, help='Use a separate path for a review archive.')
 parser.add_argument('--cv', type=Path, help='Include a Word CV in a local review archive.')
 args = parser.parse_args()
-files = ['index.html', 'diagnostika-merani.html',
+files = ['index.html', 'diagnostika-merani.html', 'packet-api.html',
          'output/pdf/jan-janda-profile-sk.pdf', 'output/pdf/jan-janda-profile-en.pdf',
          'output/cv/jan-janda-cv-en.docx']
 out = root / 'output' / 'share'

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="sk">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="color-scheme" content="light">
+ <title>Paketové REST API · Ján Janda</title>
+ <style>
+ :root{--paper:#f5f2e9;--ink:#292e25;--olive:#495941;--muted:#53604e;--rule:#c9ccbd;--panel:#202d25;--sans:Arial,Helvetica,sans-serif;--serif:Georgia,'Times New Roman',serif;--mono:Consolas,'Courier New',monospace}
+ *{box-sizing:border-box}
+ body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 var(--sans)}
+ html:lang(sk) [lang=en],html:lang(en) [lang=sk],[hidden]{display:none!important}
+ html:not(.local-preview) .local-only,html.local-preview .public-only{display:none}
+ a,button,summary{color:var(--olive);text-underline-offset:.23em}
+ button{font:inherit;cursor:pointer}
+ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--olive);outline-offset:4px}
+ ::selection{background:#d4debd;color:var(--ink)}
+ .wrap{width:min(76rem,100%);margin:auto;padding-inline:clamp(1.2rem,5vw,4rem)}
+ nav{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;padding-block:1.15rem;border-bottom:1px solid var(--rule)}
+ nav a{display:inline-block;padding:.4rem 0}nav .identity{font:1.15rem var(--serif)}
+ .hero{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(2rem,5vw,5rem);align-items:center;padding-block:clamp(1.7rem,3.4vw,3rem)}
+ .project{margin:0;color:var(--muted);font-size:.9rem}
+ h1,h2,h3,p,figure{margin:0}
+ h1{font:normal clamp(2.6rem,5.3vw,4.8rem)/1.02 var(--serif);letter-spacing:-.035em;margin:.5rem 0 1rem;text-wrap:balance}
+ h2{font:normal clamp(1.7rem,3vw,2.5rem)/1.15 var(--serif)}
+ .intro,.console-copy{max-width:63ch;color:var(--muted)}
+ .jump{display:inline-block;padding:.55rem 0;margin-top:.25rem}
+ figure{padding:clamp(1.15rem,3vw,2rem);background:var(--panel);color:#eff1e8}
+ figcaption,.method{font:.84rem/1.4 var(--mono)}
+ figcaption{color:#d9e3cb}
+ .bytes{display:flex;flex-wrap:wrap;gap:.5rem .8rem;margin:1.2rem 0}
+ .bytes span{display:grid;align-content:start;gap:.3rem}
+ .bytes b{font:normal clamp(1.2rem,2vw,1.75rem)/1.1 var(--mono);white-space:nowrap}
+ .bytes small{font:.83rem/1.4 var(--sans);color:#ced6c6}
+ .bytes .state b{color:#daed9b}
+ .sample{display:flex;align-items:center;flex-wrap:wrap;gap:.3rem 1rem;border-top:1px solid #667364;padding-top:.65rem}
+ .sample code{font:.94rem var(--mono);user-select:all}
+ .copy{background:transparent;border:0;text-decoration:underline;color:#e3efc3;padding:.45rem 0;min-height:44px}
+ .copy:focus-visible{outline-color:#daed9b}
+ .console{border-top:2px solid var(--olive);padding-block:1.5rem}
+ .console-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.7rem 1.5rem}
+ .console-copy{margin:.55rem 0 .8rem}
+ .console-link{padding:.5rem 0}
+ iframe{display:block;width:100%;height:clamp(34rem,78vh,56rem);background:#fff;border:1px solid var(--rule)}
+ .message{padding:1rem 1.15rem;background:#e9ecdf;border-left:3px solid var(--olive)}
+ #retry{border:1px solid var(--olive);background:transparent;padding:.55rem .9rem;margin-top:.6rem;min-height:44px}
+ details{margin-top:.9rem;max-width:72ch}
+ summary{cursor:pointer;width:fit-content;padding:.4rem 0}
+ details p{margin:.5rem 0}
+ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#e8e9dd;padding:.8rem 1rem;font:.9rem/1.5 var(--mono)}
+ footer{display:flex;gap:1rem;justify-content:space-between;flex-wrap:wrap;border-top:1px solid var(--rule);margin:1rem 0 2rem;padding-top:1rem;color:var(--muted);font-size:.9rem}
+ @media(max-width:48rem){.hero{grid-template-columns:minmax(0,1fr);gap:1.45rem}.bytes{gap:.6rem 1rem}iframe{height:72vh;min-height:30rem}}
+ </style>
+</head>
+<body>
+ <div class="wrap">
+  <nav aria-label="Portfolio">
+   <a id="back" href="index.html?lang=sk#case-packet-api">← <span lang="sk">Späť na portfólio</span><span lang="en">Back to portfolio</span></a>
+   <span class="identity">Ján Janda</span>
+   <a href="?lang=en" hreflang="en" lang="sk">English</a><a href="?lang=sk" hreflang="sk" lang="en">Slovenčina</a>
+  </nav>
+  <main>
+   <header class="hero">
+    <div>
+     <p class="project">AI Garage · ASP.NET Core / SQLite</p>
+     <h1><span lang="sk">Paketové REST API</span><span lang="en">Packet processing API</span></h1>
+     <p class="intro" lang="sk">Sedem bajtov nesie stav stanice. API ich dekóduje a uloží posledný platný záznam. <span class="local-only">V konzole môžete upraviť vstup a pozrieť si skutočnú HTTP odpoveď.</span></p>
+     <p class="intro" lang="en">Seven bytes carry a station’s status. The API decodes them and stores the last valid record. <span class="local-only">In the console you can edit the input and inspect the actual HTTP response.</span></p>
+     <a href="#console-title" class="jump local-only"><span lang="sk">Prejsť do konzoly ↓</span><span lang="en">Go to the console ↓</span></a>
+     <a href="#result-title" class="jump public-only"><span lang="sk">Pozrieť odpoveď API ↓</span><span lang="en">See the API response ↓</span></a>
+    </div>
+    <figure>
+     <figcaption>POST /service/data</figcaption>
+     <div class="bytes">
+      <span><b>53</b><small lang="sk">Stavový paket</small><small lang="en">Status packet</small></span>
+      <span><b>2A</b><small lang="sk">Stanica 42</small><small lang="en">Station 42</small></span>
+      <span class="state"><b>01</b><small lang="sk">Stav RESP</small><small lang="en">State RESP</small></span>
+      <span><b>C6 33 64 2B</b><small>198.51.100.43</small></span>
+     </div>
+     <div class="sample"><code id="sample">532A01C633642B</code><button type="button" id="copy" class="copy" hidden><span lang="sk">Kopírovať paket</span><span lang="en">Copy packet</span></button><span id="copy-status" role="status"></span></div>
+    </figure>
+   </header>
+   <section class="console public-only" aria-labelledby="result-title">
+    <h2 id="result-title"><span lang="sk">Čo zostalo uložené po chybnom zápise?</span><span lang="en">What survived an invalid write?</span></h2>
+    <p class="console-copy" lang="sk">V lokálnom teste zobrazený paket uložil pre stanicu 42 stav <code>RESP</code>. Pri ďalšom zápise API odmietlo neplatný stav <code>7F</code> chybou <code>400 invalid_state</code>. Následný GET vrátil tento pôvodný záznam zo SQLite.</p>
+    <p class="console-copy" lang="en">In a local test, the sample packet stored <code>RESP</code> for station 42. The API rejected the next write with <code>400 invalid_state</code> because its state byte was <code>7F</code>. A subsequent GET returned this original row from SQLite.</p>
+    <pre><code>GET /api/data
+200 OK
+
+[{
+  "id": 42, "state": "RESP",
+  "ipAddress": "198.51.100.43",
+  "formatCode": "0x53"
+}]</code></pre>
+   </section>
+   <section class="console local-only" aria-labelledby="console-title">
+    <div class="console-head">
+     <h2 id="console-title"><span lang="sk">Konzola Swagger UI</span><span lang="en">Swagger UI console</span></h2>
+     <a class="console-link" id="direct" hidden href="http://127.0.0.1:5264/swagger/index.html" target="_blank" rel="noopener"><span lang="sk">Otvoriť v novej karte ↗</span><span lang="en">Open in a new tab ↗</span></a>
+    </div>
+    <p class="console-copy" lang="sk">Rozbaľte <b>POST /service/data</b>, zvoľte <b>Try it out</b>, vložte paket do poľa <code>data</code> a stlačte <b>Execute</b>. Cez <b>GET /api/data</b> potom prečítate uložený stav.</p>
+    <p class="console-copy" lang="en">Expand <b>POST /service/data</b>, choose <b>Try it out</b>, paste the packet into <code>data</code> and select <b>Execute</b>. Then run <b>GET /api/data</b> to read the stored state.</p>
+    <p class="message" id="availability" role="status"><span lang="sk">Živá konzola vyžaduje lokálnu inštanciu API.</span><span lang="en">The live console requires a local instance of the API.</span></p>
+    <button id="retry" type="button" hidden><span lang="sk">Skúsiť pripojenie znova</span><span lang="en">Retry connection</span></button>
+    <iframe hidden id="swagger" title="Swagger UI" referrerpolicy="no-referrer"></iframe>
+    <details id="setup"><summary><span lang="sk">Ako spustiť lokálne API</span><span lang="en">Run the API locally</span></summary>
+     <p lang="sk">V koreňovom priečinku projektu PacketParser_WebAPI spustite tento príkaz v PowerShelli 7 s .NET 10 SDK. Terminál nechajte otvorený. Každé spustenie vytvorí novú dočasnú databázu SQLite. Server zastavíte cez Ctrl+C.</p>
+     <p lang="en">From the PacketParser_WebAPI repository, run this command in PowerShell 7 with the .NET 10 SDK. Leave the terminal open. Each run creates a fresh temporary SQLite database. Press Ctrl+C to stop the server.</p>
+     <pre>./scripts/Start-PortfolioSwagger.ps1</pre>
+    </details>
+   </section>
+  </main>
+  <footer><span>AI Garage REST API Example</span><span lang="sk">Syntetické pakety · lokálne prostredie</span><span lang="en">Synthetic packets · local environment</span></footer>
+ </div>
+ <script>
+ const language = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'sk';
+ document.documentElement.lang = language;
+ if (language === 'en') document.title = 'Packet processing API · Ján Janda';
+ document.querySelector('#back').href = 'index.html?lang=' + language + '#case-packet-api';
+ const say = (sk,en) => language === 'en' ? en : sk;
+ const sample = document.querySelector('#sample');
+ const copy = document.querySelector('#copy');
+ copy.hidden = false;
+ copy.addEventListener('click', async () => {
+   const status = document.querySelector('#copy-status');
+   try {
+     await navigator.clipboard.writeText(sample.textContent);
+     status.textContent = say('Skopírované.','Copied.');
+   } catch {
+     const range = document.createRange();
+     range.selectNodeContents(sample);
+     const selection = window.getSelection();
+     selection.removeAllRanges();
+     selection.addRange(range);
+     status.textContent = say('Paket je označený na kopírovanie.','Packet selected for copying.');
+   }
+ });
+
+ const direct = document.querySelector('#direct');
+ const frame = document.querySelector('#swagger');
+ const retry = document.querySelector('#retry');
+ const message = document.querySelector('#availability');
+ function connectSwagger() {
+   message.textContent = say('Pripájam lokálnu konzolu…','Connecting to the local console…');
+   message.hidden = false;
+   retry.hidden = true;
+   const probe = new Image();
+   const timer = setTimeout(() => finish(false), 5000);
+   function finish(available) {
+     clearTimeout(timer);
+     probe.onload = probe.onerror = null;
+     if (available) {
+       frame.src = direct.href;
+       frame.hidden = false;
+       message.hidden = true;
+     } else {
+       message.textContent = say('Lokálna konzola neodpovedá. Spustite API podľa návodu nižšie alebo otvorte Swagger UI v novej karte.', 'The local console did not respond. Start the API using the instructions below or open Swagger UI in a new tab.');
+       document.querySelector('#setup').open = true;
+       retry.hidden = false;
+     }
+   }
+   probe.onload = () => finish(true);
+   probe.onerror = () => finish(false);
+   probe.src = new URL('favicon-32x32.png', direct.href).href + '?t=' + Date.now();
+ }
+ const localPreview = location.protocol === 'file:' || ['localhost','127.0.0.1','[::1]'].includes(location.hostname);
+ if (localPreview) {
+   document.documentElement.classList.add('local-preview');
+   direct.hidden = false;
+   retry.addEventListener('click', connectSwagger);
+   connectSwagger();
+ }
+ </script>
+</body>
+</html>

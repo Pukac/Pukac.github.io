@@ -17,6 +17,7 @@ Visit `http://127.0.0.1:8765/`. No JavaScript packages or build step are needed 
 - Choose SK/EN in the header. The explicit `?lang=en` or `?lang=sk` URL takes precedence over a saved preference, making the language shareable.
 - Open the DrinkWater Ritual, Optotune Cockpit or AI SITES case study from the introduction. The personal projects link to their public source and verification material. The Cockpit case study links to Optotune’s public release notes and download page. Case study URLs include the selected language and the case fragment.
 - Open the measurement diagnostics example from the AI workflows section to inspect a bilingual HTML report with synthetic data.
+- Open the AI Garage project under Selected projects to view the standalone `packet-api.html` walkthrough. For its live Swagger console, run `./scripts/Start-PortfolioSwagger.ps1` from the private PacketParser_WebAPI repository and open the walkthrough locally. The public portfolio does not connect to a visitor’s local services.
 - Expand the technical catalogue under Professional experience to use the filters or open a work area. Close its dialog with the close button, Escape or the backdrop.
 - Open the notes for short articles on automation and device diagnostics. Each note has a shareable URL such as `?lang=en#note-debugging` that opens the matching disclosure.
 - The automation note links to the diagnostics demo so readers can compare the Python calculation with the AI-assisted summary.

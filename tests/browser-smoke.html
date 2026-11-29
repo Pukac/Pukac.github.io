@@ -23,6 +23,9 @@ check('matching profile '+language,d.querySelector('#download-profile').href.end
 const cvLink=d.querySelector('#download-cv');
 check('English Word CV '+language,cvLink.getAttribute('href')==='output/cv/jan-janda-cv-en.docx'&&cvLink.hasAttribute('download')&&cvLink.textContent.trim()===(language==='sk'?'Stiahnuť anglické CV · Word':'Download English CV · Word'));
 check('matching metadata '+language,d.title===d.querySelector('meta[property="og:title"]').content);
+const packet=d.querySelector('#case-packet-api');
+const packetLink=packet.querySelector('a');
+check('dedicated packet API page '+language,packetLink.getAttribute('href')==='packet-api.html?lang='+language&&!packet.querySelector('button,iframe'));
 const caseIds=['case-drinkwater','case-ai-sites'];
 check('Optotune leads the project list '+language,
 d.querySelector('#showcase .case-study')?.id==='case-optotune');

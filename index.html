@@ -1665,6 +1665,14 @@ dialog {
   margin-top: 14px;
 }
 
+.packet-feature { grid-column: 1 / -1; }
+@media (min-width: 850px) {
+  .packet-feature { display: grid; grid-template-columns: 1fr 1.25fr; gap: .45rem 3rem; align-items: start; }
+  .packet-feature header { grid-row: span 2; }
+  .packet-feature .case-links { grid-column: 2; }
+}
+
+
 #about .about-intro {
   margin-bottom: 22px;
 }
@@ -1849,6 +1857,7 @@ dialog {
      <h2 data-t="softwareTitle">Softvérový vývoj</h2>
      <p class="offer-copy" data-t="softwareCopy">Desktop, Android a web. Pri technickom softvéri sa venujem aj migráciám .NET, SDK a integrácii zariadení.</p>
      <a href="?lang=sk#case-optotune" class="offer-link" data-case="case-optotune"><span data-t="optotuneCaseLink">Modernizácia Optotune Cockpit</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+     <a href="?lang=sk#case-packet-api" class="secondary-offer-link" data-case="case-packet-api" data-t="packetCaseLink">Paketové REST API v .NET</a>
      <a href="?lang=sk#case-drinkwater" class="secondary-offer-link" data-case="case-drinkwater" data-t="softwareLink">Prípadová štúdia DrinkWater Ritual</a>
     </div>
    </article>
@@ -1885,6 +1894,14 @@ dialog {
     <ul class="case-links">
      <li><a href="https://www.optotune.com/software-download/" data-t="optotuneDownloadLink">Verejné poznámky k vydaniu Optotune</a></li>
     </ul>
+   </article>
+   <article id="case-packet-api" class="case-study packet-feature" aria-labelledby="case-packet-api-title">
+    <header>
+     <h3 id="case-packet-api-title" data-t="packetCaseTitle">AI Garage · Paketové REST API</h3>
+     <p>ASP.NET Core · .NET 10 · SQLite</p>
+    </header>
+    <p class="case-summary" data-t="packetCaseSummary">Pri modernizácii API som odstránil chybu súbehu v parseri. Každá požiadavka teraz dostane vlastný výsledok a chybný paket neprepíše posledný platný stav stanice.</p>
+    <ul class="case-links"><li><a id="packet-case-link" href="packet-api.html?lang=sk" data-t="packetWalkthrough">Otvoriť ukážku REST API →</a></li></ul>
    </article>
    <article id="case-drinkwater" class="case-study" aria-labelledby="case-drinkwater-title">
     <header>
@@ -2303,6 +2320,10 @@ const CONTENT = {
     "caseRoleTitle": "Moje riešenie",
     "caseResultTitle": "Výsledok a overenie",
     "drinkCaseType": "Android aplikácia a samostatný webový prototyp",
+    "packetCaseTitle": "AI Garage · Paketové REST API",
+    "packetCaseLink": "Paketové REST API v .NET",
+    "packetCaseSummary": "Pri modernizácii API som odstránil chybu súbehu v parseri. Každá požiadavka teraz dostane vlastný výsledok a chybný paket neprepíše posledný platný stav stanice.",
+    "packetWalkthrough": "Otvoriť ukážku REST API →",
     "drinkCaseTitle": "DrinkWater Ritual",
     "drinkCaseBrief": "Zaznamenávať pitný režim a nastaviť pripomienky aj bez pripojenia.",
     "drinkCaseRole": "Vytvoril som Android aplikáciu v C#. Pred každou zmenou úložisko načíta aktuálne údaje, aby úprava pripomienok zachovala nové záznamy.",
@@ -2579,6 +2600,10 @@ const CONTENT = {
     "caseRoleTitle": "My approach",
     "caseResultTitle": "Outcome and verification",
     "drinkCaseType": "Android app and separate web prototype",
+    "packetCaseTitle": "AI Garage · Packet processing API",
+    "packetCaseLink": ".NET packet processing API",
+    "packetCaseSummary": "I fixed a parser race condition while modernising the API. Each request now gets its own result, and an invalid packet leaves the station’s last valid state intact.",
+    "packetWalkthrough": "Explore the REST API →",
     "drinkCaseTitle": "DrinkWater Ritual",
     "drinkCaseBrief": "Log water intake and set reminders offline.",
     "drinkCaseRole": "I built the Android app in C#. Before applying an update, the store reads the latest data, so editing reminders preserves newer entries.",
@@ -2643,11 +2668,14 @@ function element(tag,cls,text){const el=document.createElement(tag);if(cls)el.cl
 function icon(name){const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.classList.add('icon');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');const path=document.createElementNS(svg.namespaceURI,'path');path.setAttribute('d',{outbound:'M5 19 19 5M5 5h14v14',down:'M12 4v16m-6-6 6 6 6-6'}[name]);svg.append(path);return svg;}
 function caseUrl(id){return '?lang='+language+'#'+id;}
 function demoUrl(){return 'diagnostika-merani.html?lang='+language;}
+
+
 function render(){
  const c=CONTENT[language]; document.documentElement.lang=language;document.title=c.title;$('meta[name="description"]').content=c.description;
  document.querySelector('meta[property="og:title"]').content=c.title;document.querySelector('meta[property="og:description"]').content=c.description;
  document.querySelectorAll('[data-t]').forEach(el=>el.textContent=c[el.dataset.t]);
  document.querySelectorAll('[data-html]').forEach(el=>el.innerHTML=c[el.dataset.html]);
+ $('#packet-case-link').href='packet-api.html?lang='+language;
  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===language)));
  $('#main-nav').setAttribute('aria-label',c.navLabel);$('#filters').setAttribute('aria-label',c.filterLabel);$('#dialog-close').setAttribute('aria-label',c.close);
  $('#download-profile').href='output/pdf/jan-janda-profile-'+language+'.pdf';$('#print-content').setAttribute('aria-label',c.profileAria);$('#showcase-language').href='?lang='+(language==='sk'?'en':'sk')+'#case-ai-sites';
