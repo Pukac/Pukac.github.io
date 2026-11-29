@@ -52,12 +52,14 @@ test('all static fragment links resolve to unique IDs', () => {
   }
 });
 
-test('language-specific profile downloads exist', () => {
+test('the PDF profiles and English Word CV are available for download', () => {
   for (const language of ['sk', 'en']) {
     const path = resolve(root, `output/pdf/jan-janda-profile-${language}.pdf`);
     assert.ok(existsSync(path));
     assert.equal(readFileSync(path).subarray(0, 5).toString(), '%PDF-');
   }
+  const [, cvPath] = shell.match(/id="download-cv" href="([^"]+)" download/);
+  assert.equal(readFileSync(resolve(root, cvPath)).subarray(0, 4).toString('hex'), '504b0304');
 });
 
 test('working notes and work areas remain readable without JavaScript', () => {

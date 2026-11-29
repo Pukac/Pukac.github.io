@@ -11,7 +11,8 @@ parser.add_argument('--output', type=Path, help='Use a separate path for a revie
 parser.add_argument('--cv', type=Path, help='Include a Word CV in a local review archive.')
 args = parser.parse_args()
 files = ['index.html', 'diagnostika-merani.html',
-         'output/pdf/jan-janda-profile-sk.pdf', 'output/pdf/jan-janda-profile-en.pdf']
+         'output/pdf/jan-janda-profile-sk.pdf', 'output/pdf/jan-janda-profile-en.pdf',
+         'output/cv/jan-janda-cv-en.docx']
 out = root / 'output' / 'share'
 target = args.output or out / 'jan-janda-portfolio-v1.0.zip'
 if args.cv and not args.output:
@@ -29,12 +30,12 @@ with zipfile.ZipFile(target, 'w', compression=zipfile.ZIP_DEFLATED) as archive:
     archive.writestr('START-HERE.txt',
         'Ján Janda | Software, AI & web solutions\n\n'
         'EN: Extract this archive and open index.html in your browser. Use EN in the top navigation for English. '
-        'The two profiles are in output/pdf. The diagnostic demo opens from the site and uses synthetic data. '
+        'The PDFs are in output/pdf and the English Word CV is in output/cv. The diagnostic demo uses synthetic data. '
         'PDF links point to the public domain and open the new material after publication.\n'
         + ('The English Word CV is included as Jan-Janda-CV-EN.docx.\n' if args.cv else '') +
         '\n'
         'SK: Rozbaľte archív a otvorte index.html v prehliadači. Jazyk môžete prepnúť v hornej navigácii. '
-        'Oba profily nájdete v output/pdf. Ukážka diagnostiky na webe používa syntetické dáta. '
+        'PDF profily sú v output/pdf a anglické Word CV je v output/cv. Ukážka diagnostiky používa syntetické dáta. '
         'Odkazy z PDF smerujú na verejnú doménu a nový obsah otvoria po zverejnení.\n'
         + ('Anglické CV vo Worde je súbor Jan-Janda-CV-EN.docx.\n' if args.cv else ''))
     archive.writestr('MANIFEST.json', json.dumps(manifest, ensure_ascii=False, indent=2))

@@ -20,7 +20,7 @@ Visit `http://127.0.0.1:8765/`. No JavaScript packages or build step are needed 
 - Expand the technical catalogue under Professional experience to use the filters or open a work area. Close its dialog with the close button, Escape or the backdrop.
 - Open the notes for short articles on automation and device diagnostics. Each note has a shareable URL such as `?lang=en#note-debugging` that opens the matching disclosure.
 - The automation note links to the diagnostics demo so readers can compare the Python calculation with the AI-assisted summary.
-- Download the profile from About. The selected language chooses the matching PDF.
+- Download a language-specific PDF profile or the English Word CV from About.
 - Use the collaboration section's LinkedIn action to start a conversation. The website does not submit messages or collect form data.
 
 The Slovak work areas and full notes are also in the initial HTML, so they remain readable without JavaScript. Dynamic language selection, filters and modal dialogs need JavaScript.
@@ -34,7 +34,7 @@ python scripts/export-profiles.py
 python scripts/package-share.py
 ```
 
-Tests use the Node.js standard library. Profile export uses ReportLab and the installed Windows Arial/Georgia fonts. PDFs are generated from the website's own `CONTENT`, which keeps wording aligned. Re-export after changing profile text. The share archive contains only the page, the two PDFs and short opening instructions; it excludes backups and agent instructions.
+Tests use the Node.js standard library. Profile export uses ReportLab and the installed Windows Arial/Georgia fonts. PDFs are generated from the website's own `CONTENT`, which keeps wording aligned. Re-export after changing profile text. The share archive includes the site, the diagnostic demo, the two PDFs, the English Word CV and opening instructions.
 
 See [tests/README.md](tests/README.md) for the reproducible browser smoke page and its limits. Local checks used the bundled Python runtime by absolute path; the `python` commands above require a working Python installation on the contributor's PATH.
 
@@ -50,6 +50,6 @@ Work areas describe personal experience; they are not invented client case studi
 
 Public portfolio: [pukac.github.io](https://pukac.github.io/). The English entry point is [pukac.github.io/?lang=en](https://pukac.github.io/?lang=en).
 
-GitHub Pages builds and deploys the `master` branch. Check the repository's **pages build and deployment** Actions run for the release commit, then verify the public HTML and both PDF downloads. A successful local test alone does not verify a deployment.
+GitHub Pages builds and deploys the `master` branch. Check the repository's **pages build and deployment** Actions run for the release commit, then verify the public HTML and the PDF and Word downloads. A successful local test alone does not verify a deployment.
 
-Local collaboration context, original backups and file handoff archives are excluded by `.gitignore`. The downloadable profiles in `output/pdf/` are public website assets.
+The public downloads live in `output/pdf/` and `output/cv/`. Local collaboration context, backups and review archives are excluded by `.gitignore`.

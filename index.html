@@ -486,7 +486,10 @@ h2 {
 
 
 
-.profile-button {
+.profile-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
   margin-top: 9px;
 }
 
@@ -2031,7 +2034,10 @@ dialog {
    <li><a href="https://www.polarfoxes.sk/" data-t="clubSiteLink">Klubový web</a></li>
    <li><a href="https://www.polarfoxes.sk/c/muzi-vitazstvo-nad-nitrou-a-lekcia-od-domaceho-trencina-120" data-t="clubArticleLink">Ukážka klubovej komunikácie</a></li>
   </ul>
-  <a class="text-link profile-button" id="download-profile" href="output/pdf/jan-janda-profile-sk.pdf" download><span data-t="printProfile">Stiahnuť profesijný profil · PDF</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+  <div class="profile-downloads">
+   <a class="text-link" id="download-profile" href="output/pdf/jan-janda-profile-sk.pdf" download><span data-t="printProfile">Stiahnuť profesijný profil · PDF</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+   <a class="text-link" id="download-cv" href="output/cv/jan-janda-cv-en.docx" download><span data-t="downloadCv">Stiahnuť anglické CV · Word</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+  </div>
  </section>
 
  <section id="contact" class="contact-section" aria-labelledby="contact-title"><div><span id="note-remote-brief"></span><h2 id="contact-title" data-html="contactTitle">Máte zadanie?</h2></div><div class="contact-content"><p data-t="contactCopy">Napíšte mi, čo potrebujete vyriešiť a aký výstup očakávate. Ak máte zdieľateľnú ukážku vstupu, priložte ju.</p><a href="https://www.linkedin.com/in/j%C3%A1n-janda-0052a4221/" class="primary contact-primary" target="_blank" rel="noopener noreferrer"><span data-t="contactButton">Napísať cez LinkedIn</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg><span class="sr-only" data-t="externalTab">otvorí sa v novej karte</span></a><p class="contact-meta" data-t="contactMeta">Full remote · B2B · rozsah podľa dohody</p></div></section>
@@ -2060,7 +2066,7 @@ dialog {
  <p>Angličtina · plynulá pracovná komunikácia</p>
  <h2>Polar Foxes Sereď</h2>
  <p>V Polar Foxes Sereď trénujem prípravku a som členom správnej rady. Pomáham s chodom klubu a pri príprave tréningov používam AI na prvý návrh. <a href="https://www.polarfoxes.sk/">Klubový web</a></p>
- <p class="print-bottom"><a href="https://www.linkedin.com/in/j%C3%A1n-janda-0052a4221/">LinkedIn · Ján Janda</a> · <a href="https://pukac.github.io/?lang=sk#showcase">Portfólio na pukac.github.io</a></p>
+ <p class="print-bottom"><a href="https://www.linkedin.com/in/j%C3%A1n-janda-0052a4221/">LinkedIn · Ján Janda</a> · <a href="https://pukac.github.io/?lang=sk#showcase">Portfólio na pukac.github.io</a> · <a href="https://pukac.github.io/output/cv/jan-janda-cv-en.docx">Anglické CV · Word</a></p>
 </section>
 <script>
 // All copy lives here. Internal documents, usage analytics and unverified impact claims are deliberately not embedded.
@@ -2109,6 +2115,8 @@ const CONTENT = {
     "aboutTwo": "Mimo práce ma najčastejšie baví pohyb. Hrám florbal, rád chodím do hôr a jazdím na bicykli. Keď chcem spomaliť, venujem sa joge.",
     "landscapeCaption": "AJ MIMO OBRAZOVKY.",
     "printProfile": "Stiahnuť profesijný profil · PDF",
+    "downloadCv": "Stiahnuť anglické CV · Word",
+    "profileCv": "Anglické CV · Word",
     "backTop": "Späť hore ↑",
     "close": "Zavrieť",
     "detail": "Viac o téme",
@@ -2383,6 +2391,8 @@ const CONTENT = {
     "aboutTwo": "Outside work, I like to stay active. I play floorball, enjoy hiking in the mountains and go cycling. When I want to slow down, I do yoga.",
     "landscapeCaption": "BEYOND THE SCREEN, TOO.",
     "printProfile": "Download professional profile · PDF",
+    "downloadCv": "Download English CV · Word",
+    "profileCv": "English CV · Word",
     "backTop": "Back to top ↑",
     "close": "Close",
     "detail": "More about this topic",
@@ -2720,7 +2730,8 @@ function renderPrint(){
  const club=element('a','',c.clubSiteLink);club.href='https://www.polarfoxes.sk/';
  const role=element('p','',c.profilePersonal+' ');role.append(club);
  root.append(element('h2','',c.printSkills),element('p','',c.profileStack),element('p','',c.profileEnglish),element('h2','','Polar Foxes Sereď'),role);
- const bottom=element('p','print-bottom',c.printContact);const link=element('a','','linkedin.com/in/ján-janda-0052a4221');link.href='https://www.linkedin.com/in/j%C3%A1n-janda-0052a4221/';bottom.append(link,' · ');const website=element('a','',c.profileWebsite);website.href='https://pukac.github.io/'+caseUrl('showcase');bottom.append(website);root.append(bottom);
+ const bottom=element('p','print-bottom',c.printContact);const link=element('a','','linkedin.com/in/ján-janda-0052a4221');link.href='https://www.linkedin.com/in/j%C3%A1n-janda-0052a4221/';bottom.append(link,' · ');const website=element('a','',c.profileWebsite);website.href='https://pukac.github.io/'+caseUrl('showcase');
+ const cv=element('a','',c.profileCv);cv.href=new URL($('#download-cv').getAttribute('href'),'https://pukac.github.io/').href;bottom.append(website,' · ',cv);root.append(bottom);
 }
 render();
 revealLinkedNote(true);
