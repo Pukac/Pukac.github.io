@@ -84,7 +84,7 @@ for language, c in CONTENT.items():
              Paragraph(drinkwater + ' — ' + escape(c['profileCaseDrink']), styles['body']),
              Paragraph(ai_sites + ' — ' + escape(c['profileCaseSite']), styles['body']),
              Paragraph(diagnostics + ' — ' + escape(c['profileDemoCopy']), styles['body']),
-             p(c['printSkills'], 'heading'), p(c['profileStack']),
+             p(c['printSkills'], 'heading'), p(c['profileStack']), p(c['profileEnglish'], 'small'),
              p('Polar Foxes Sereď', 'heading'),
              Paragraph(escape(c['profilePersonal']) + ' ' + club_site, styles['body']),
              Spacer(1, 8)]

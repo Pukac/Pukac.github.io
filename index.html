@@ -2057,6 +2057,7 @@ dialog {
  <p><a href="https://pukac.github.io/diagnostika-merani.html?lang=sk">HTML diagnostika meraní</a> — Ukážka vyhodnotenia odchýlok a kontroly zhrnutia s AI na syntetických dátach.</p>
  <h2>Technológie</h2>
  <p>C# / .NET / WPF / C++ / Python / SDK / Android</p>
+ <p>Angličtina · plynulá pracovná komunikácia</p>
  <h2>Polar Foxes Sereď</h2>
  <p>V Polar Foxes Sereď trénujem prípravku a som členom správnej rady. Pomáham s chodom klubu a pri príprave tréningov používam AI na prvý návrh. <a href="https://www.polarfoxes.sk/">Klubový web</a></p>
  <p class="print-bottom"><a href="https://www.linkedin.com/in/j%C3%A1n-janda-0052a4221/">LinkedIn · Ján Janda</a> · <a href="https://pukac.github.io/?lang=sk#showcase">Portfólio na pukac.github.io</a></p>
@@ -2287,6 +2288,7 @@ const CONTENT = {
     "profileFooter": "Vývoj softvéru · AI v pracovných postupoch",
     "profileAria": "Profesijný profil Jána Jandu",
     "profileStack": "C# / .NET / WPF / C++ / Python / SDK / Android",
+    "profileEnglish": "Angličtina · plynulá pracovná komunikácia",
     "aboutEducation": "Technické vzdelanie zo STU v Trnave dopĺňa študijný pobyt Erasmus+ na TalTech v Tallinne.",
     "casesTitle": "Vybrané projekty",
     "caseBriefTitle": "Zadanie",
@@ -2560,6 +2562,7 @@ const CONTENT = {
     "profileFooter": "Software engineering · AI in everyday workflows",
     "profileAria": "Ján Janda professional profile",
     "profileStack": "C# / .NET / WPF / C++ / Python / SDK / Android",
+    "profileEnglish": "English · Fluent",
     "aboutEducation": "My technical education at the Slovak University of Technology in Trnava includes an Erasmus+ study stay at TalTech in Tallinn.",
     "casesTitle": "Selected projects",
     "caseBriefTitle": "The brief",
@@ -2716,7 +2719,7 @@ function renderPrint(){
  const example=element('p','');example.append(demo,' — '+c.profileDemoCopy);root.append(example);
  const club=element('a','',c.clubSiteLink);club.href='https://www.polarfoxes.sk/';
  const role=element('p','',c.profilePersonal+' ');role.append(club);
- root.append(element('h2','',c.printSkills),element('p','',c.profileStack),element('h2','','Polar Foxes Sereď'),role);
+ root.append(element('h2','',c.printSkills),element('p','',c.profileStack),element('p','',c.profileEnglish),element('h2','','Polar Foxes Sereď'),role);
  const bottom=element('p','print-bottom',c.printContact);const link=element('a','','linkedin.com/in/ján-janda-0052a4221');link.href='https://www.linkedin.com/in/j%C3%A1n-janda-0052a4221/';bottom.append(link,' · ');const website=element('a','',c.profileWebsite);website.href='https://pukac.github.io/'+caseUrl('showcase');bottom.append(website);root.append(bottom);
 }
 render();
